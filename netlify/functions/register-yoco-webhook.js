@@ -15,7 +15,7 @@
 
 const crypto = require("crypto");
 
-const WEBHOOK_URL = "https://earthsigntravelagency.netlify.app/api/yoco-webhook";
+const WEBHOOK_URL = "https://earthsigntravel.co.za/api/yoco-webhook";
 const WEBHOOKS_ENDPOINT = "https://payments.yoco.com/api/webhooks";
 const TOKEN_MESSAGE = "earthsign-register-webhook";
 

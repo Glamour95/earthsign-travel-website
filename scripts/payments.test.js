@@ -4,6 +4,8 @@ const test = require("node:test");
 
 const webhook = require("../netlify/functions/yoco-webhook.js");
 const register = require("../netlify/functions/register-yoco-webhook.js");
+const checkoutFn = require("../netlify/functions/create-checkout.js");
+const catalogue = require("../data/packages.json");
 
 const NOW = 1_700_000_000;
 const SIGNING_SECRET = `whsec_${Buffer.from("test-secret-key-32bytes-long!!!!").toString("base64")}`;
@@ -29,7 +31,7 @@ function checkout(overrides = {}) {
     metadata: {
       packageId: "yoco-test-package",
       paymentType: "full",
-      source: "earthsigntravels.co.za",
+      source: "earthsigntravel.co.za",
     },
     processingMode: "test",
     ...overrides,
@@ -264,7 +266,7 @@ test("registration requires the derived admin token and returns only status, id,
     assert.deepEqual(body, {
       status: "registered",
       id: "sub_testwebhook",
-      url: "https://earthsigntravelagency.netlify.app/api/yoco-webhook",
+      url: "https://earthsigntravel.co.za/api/yoco-webhook",
     });
     assert.equal(calls[0].method, "GET");
     assert.equal(calls[1].method, "POST");
@@ -328,6 +330,74 @@ test("ADMIN_SETUP_TOKEN replaces the derived token", async () => {
     else process.env.YOCO_SECRET_KEY = previousKey;
     if (previousAdmin === undefined) delete process.env.ADMIN_SETUP_TOKEN;
     else process.env.ADMIN_SETUP_TOKEN = previousAdmin;
+  }
+});
+
+test("checkout return URLs use the live domain for test and live keys", async () => {
+  assert.equal(checkoutFn.siteUrl({ headers: { host: "earthsigntravelagency.netlify.app" } }), "https://earthsigntravel.co.za");
+  assert.equal(checkoutFn.siteUrl({ headers: { host: "localhost:8888" } }), "http://localhost:8888");
+
+  const pkg = catalogue.packages.find((item) => item.id === "kruger-sanparks-self-drive");
+  const previousPricing = pkg.pricing;
+  pkg.pricing = { basis: "per package", full: 1000 };
+  const previousKey = process.env.YOCO_SECRET_KEY;
+  const originalFetch = global.fetch;
+  const sent = [];
+  global.fetch = async (url, options) => {
+    sent.push({
+      url,
+      authorization: options.headers.Authorization,
+      body: JSON.parse(options.body),
+    });
+    return {
+      ok: true,
+      status: 200,
+      json: async () => ({ id: "ch_abc12345", redirectUrl: "https://c.yoco.com/checkout/ch_abc12345" }),
+    };
+  };
+  try {
+    process.env.YOCO_SECRET_KEY = "sk_test_example";
+    const testRes = await checkoutFn.handler({
+      httpMethod: "POST",
+      headers: { host: "earthsigntravelagency.netlify.app" },
+      body: JSON.stringify({ packageId: "yoco-test-package", paymentType: "full", amount: 1 }),
+    });
+    assert.equal(testRes.statusCode, 200);
+    assert.equal(sent[0].authorization, "Bearer sk_test_example");
+    assert.equal(sent[0].url, "https://payments.yoco.com/api/checkouts");
+    assert.equal(sent[0].body.successUrl, "https://earthsigntravel.co.za/payment-success.html?package=yoco-test-package");
+    assert.equal(sent[0].body.cancelUrl, "https://earthsigntravel.co.za/payment-cancelled.html?package=yoco-test-package");
+    assert.equal(sent[0].body.failureUrl, "https://earthsigntravel.co.za/payment-failed.html?package=yoco-test-package");
+    assert.equal(sent[0].body.metadata.source, "earthsigntravel.co.za");
+    assert.equal(sent[0].body.mode, undefined);
+    assert.equal(sent[0].body.processingMode, undefined);
+
+    process.env.YOCO_SECRET_KEY = "sk_live_example";
+    const blocked = await checkoutFn.handler({
+      httpMethod: "POST",
+      headers: { host: "earthsigntravel.co.za" },
+      body: JSON.stringify({ packageId: "yoco-test-package", paymentType: "full" }),
+    });
+    assert.equal(blocked.statusCode, 400);
+    assert.equal(sent.length, 1);
+
+    const liveRes = await checkoutFn.handler({
+      httpMethod: "POST",
+      headers: { host: "deploy-preview-4--earthsigntravelagency.netlify.app" },
+      body: JSON.stringify({ packageId: "kruger-sanparks-self-drive", paymentType: "full", amount: 1 }),
+    });
+    assert.equal(liveRes.statusCode, 200);
+    assert.equal(sent[1].authorization, "Bearer sk_live_example");
+    assert.equal(sent[1].body.amount, 1000);
+    assert.equal(sent[1].body.successUrl, "https://earthsigntravel.co.za/payment-success.html?package=kruger-sanparks-self-drive");
+    assert.equal(sent[1].body.cancelUrl, "https://earthsigntravel.co.za/payment-cancelled.html?package=kruger-sanparks-self-drive");
+    assert.equal(sent[1].body.failureUrl, "https://earthsigntravel.co.za/payment-failed.html?package=kruger-sanparks-self-drive");
+    assert.equal(sent[1].body.mode, undefined);
+  } finally {
+    pkg.pricing = previousPricing;
+    global.fetch = originalFetch;
+    if (previousKey === undefined) delete process.env.YOCO_SECRET_KEY;
+    else process.env.YOCO_SECRET_KEY = previousKey;
   }
 });
 

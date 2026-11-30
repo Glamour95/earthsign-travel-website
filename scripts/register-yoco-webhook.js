@@ -2,7 +2,7 @@
 // (POST /api/register-yoco-webhook). See README.
 // The signing secret is removed before anything is printed.
 //
-//   YOCO_SECRET_KEY=sk_test_xxx node scripts/register-yoco-webhook.js https://earthsigntravelagency.netlify.app/api/yoco-webhook
+//   YOCO_SECRET_KEY=sk_test_xxx node scripts/register-yoco-webhook.js https://earthsigntravel.co.za/api/yoco-webhook
 
 const url = process.argv[2];
 const key = process.env.YOCO_SECRET_KEY;

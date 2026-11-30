@@ -66,10 +66,9 @@ In Netlify: **Site configuration > Environment variables > Add a variable**.
 
 | Key | Value | Notes |
 | --- | --- | --- |
-| `YOCO_SECRET_KEY` | Your Yoco **secret test key** (`sk_test_...`) | Checkout API secret key from the Yoco app (How to connect). Mark it as secret. This is not a Yoco API JWT. |
+| `YOCO_SECRET_KEY` | `sk_test_...` now, `sk_live_...` when you go live | The same variable. Yoco uses a test key as test mode and a live key as live mode. Mark it as secret. |
 | `YOCO_WEBHOOK_SECRET` (optional) | A `whsec_...` signing secret | Leave this unset. Payments are confirmed by reading the checkout back from Yoco. Set it only if you saved a signing secret and want signature checks as well. |
 | `ADMIN_SETUP_TOKEN` (optional) | Any private string | Only if you want to choose the token for step 3. If unset, the token is derived from `YOCO_SECRET_KEY`. |
-| `SITE_URL` (optional) | `https://earthsigntravels.co.za` | Forces the return links to the real domain. Netlify's own `URL` is used if this isn't set. |
 
 After adding or changing variables, go to **Deploys > Trigger deploy > Deploy site** so the functions pick them up.
 
@@ -85,11 +84,13 @@ YOCO_SECRET_KEY=sk_test_xxx node -e "console.log(require('crypto').createHmac('s
 Use the same secret key that is stored in Netlify. Then:
 
 ```bash
-curl -sS -X POST https://earthsigntravelagency.netlify.app/api/register-yoco-webhook \
+curl -sS -X POST https://earthsigntravel.co.za/api/register-yoco-webhook \
   -H "x-admin-token: PASTE_THE_HEX_HERE"
 ```
 
-A new registration responds with `{"status":"registered","id":"sub_...","url":"https://earthsigntravelagency.netlify.app/api/yoco-webhook"}`. Running it again responds with `"status":"already_registered"` and the same id and url. The response never includes the signing secret.
+A new registration responds with `{"status":"registered","id":"sub_...","url":"https://earthsigntravel.co.za/api/yoco-webhook"}`. Running it again responds with `"status":"already_registered"` and the same id and url. The response never includes the signing secret.
+
+Success, cancel, and failure pages sent to Yoco are `https://earthsigntravel.co.za/payment-success.html`, `payment-cancelled.html`, and `payment-failed.html`. Local `netlify dev` on localhost keeps local return pages.
 
 If you set `ADMIN_SETUP_TOKEN` in Netlify, send that value as `x-admin-token` instead of the hex above, and redeploy before calling so the function can see it.
 
@@ -162,8 +163,8 @@ Each package looks like this:
 
 Once Yoco has verified the test integration:
 1. In the Yoco portal, copy your **live secret key** (`sk_live_...`).
-2. In Netlify, change `YOCO_SECRET_KEY` to the live key.
-3. Redeploy, then register the webhook again with step 3. The admin token changes when the secret key changes, unless `ADMIN_SETUP_TOKEN` is set. Leave `YOCO_WEBHOOK_SECRET` unset.
+2. In Netlify, change `YOCO_SECRET_KEY` to the live key (`sk_live_...`). Leave every other variable as it is. Redeploy so the function picks up the new key.
+3. Register the webhook again with step 3, using the live key to print the admin token. The webhook URL stays `https://earthsigntravel.co.za/api/yoco-webhook`. The admin token changes when the secret key changes, unless `ADMIN_SETUP_TOKEN` is set. Leave `YOCO_WEBHOOK_SECRET` unset.
 4. In `data/packages.json`, set the test package to `"active": false`. (The checkout function also refuses to charge the test package with a live key.)
 5. Trigger a redeploy. No code changes are needed.
 

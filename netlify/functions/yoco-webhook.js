@@ -96,7 +96,7 @@ function decisionFromCheckout(evt, checkout) {
     packageId: meta.packageId || "",
     paymentType: meta.paymentType || "",
   };
-  if (meta.source && meta.source !== "earthsigntravels.co.za") {
+  if (meta.source && meta.source !== "earthsigntravel.co.za") {
     return { confirm: false, retry: false, reason: "checkout is not from this site", trusted };
   }
   const claimed = claimedPaymentId(evt);
