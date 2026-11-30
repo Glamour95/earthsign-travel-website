@@ -7,7 +7,7 @@
 (function () {
   "use strict";
 
-  var EMAIL = "earthsignlistings@gmail.com";
+  var EMAIL = "bookings@earthsigntravel.co.za";
   var WHATSAPP = "27737409310";
   var CHECKOUT_ENDPOINT = "/api/create-checkout";
 
@@ -200,8 +200,8 @@
 
   /* ---------- Enquiry forms ----------
      On Netlify, submissions go to Netlify Forms (set email notifications to
-     earthsignlistings@gmail.com in the Netlify dashboard). If the POST fails
-     (e.g. while still hosted on GitHub Pages), we open a pre-filled email. */
+     bookings@earthsigntravel.co.za in the Netlify dashboard). If the POST fails,
+     we open a pre-filled email to that address. */
   document.querySelectorAll("[data-enquiry-form]").forEach(function (form) {
     form.addEventListener("submit", function (e) {
       e.preventDefault();
