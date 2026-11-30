@@ -1,5 +1,5 @@
 {
-  "_readme": "Single source of truth for packages. The website cards AND the Yoco checkout function read this file. Prices are in CENTS (R1 = 100). Set pricing to null for quote-only trips. See README.md > Adding packages.",
+  "_readme": "Single source of truth for packages. The website cards AND the Yoco checkout function read this file. Prices are in CENTS (R1 = 100). Set pricing to null for quote-only trips. See README.md > Adding packages. The only approved public prices are the festive staff-outing from prices already published on social/festive/30nov-status-2-staff-outings-1080x1920.png and the matching outings carousel: Adventure day R950, Canyon boat cruise R631, Conservation centre day R488, each per person for a group of 10. Do not add any other amount. Deposit is half of that from price, per person, because that same graphic says a 50% deposit secures the date. Pay now charges the from price for one person, not a group total.",
   "currency": "ZAR",
   "regions": {
     "kruger-mpumalanga": "Kruger & Mpumalanga",
@@ -34,6 +34,73 @@
         "basis": "per package",
         "full": 1000,
         "deposit": 500
+      }
+    },
+    {
+      "id": "festive-adventure-day",
+      "active": true,
+      "name": "Adventure day",
+      "region": "kruger-mpumalanga",
+      "budget": "mid-range",
+      "nightsMin": 0,
+      "nightsMax": 0,
+      "lengthLabel": "Day trip",
+      "summary": "A bush adventure day in the Lowveld, with quad biking, a zip line and paintball. Everyone is back the same day.",
+      "includes": [
+        "Quad biking",
+        "A zip line",
+        "Paintball"
+      ],
+      "image": "images/safari.jpg",
+      "pricing": {
+        "basis": "per person, group of 10",
+        "from": true,
+        "full": 95000,
+        "deposit": 47500
+      }
+    },
+    {
+      "id": "festive-canyon-boat-cruise",
+      "active": true,
+      "name": "Canyon boat cruise",
+      "region": "kruger-mpumalanga",
+      "budget": "mid-range",
+      "nightsMin": 0,
+      "nightsMax": 0,
+      "lengthLabel": "Day trip",
+      "summary": "A 90-minute guided boat cruise on the dam in Blyde River Canyon, with cliff views.",
+      "includes": [
+        "Guided boat cruise",
+        "Canyon views"
+      ],
+      "image": "images/service-mpumalanga.webp",
+      "pricing": {
+        "basis": "per person, group of 10",
+        "from": true,
+        "full": 63100,
+        "deposit": 31550,
+        "note": "Park entry is extra."
+      }
+    },
+    {
+      "id": "festive-conservation-centre-day",
+      "active": true,
+      "name": "Conservation centre day",
+      "region": "kruger-mpumalanga",
+      "budget": "mid-range",
+      "nightsMin": 0,
+      "nightsMax": 0,
+      "lengthLabel": "Day trip",
+      "summary": "A guided visit to a wildlife conservation centre in the Lowveld. A day out for a group, not an overnight safari.",
+      "includes": [
+        "Guided visit to a wildlife conservation centre"
+      ],
+      "image": "images/hero-leopard.webp",
+      "pricing": {
+        "basis": "per person, group of 10",
+        "from": true,
+        "full": 48800,
+        "deposit": 24400
       }
     },
     {

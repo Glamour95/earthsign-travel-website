@@ -84,23 +84,39 @@
     return max >= r[0] && min <= r[1];
   }
 
+  function waBookHref(name) {
+    var text = "Hello Earthsign Travel, I'd like to book the " + name + " package.";
+    return "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(text);
+  }
+
   function card(p) {
     var regions = catalogue.regions || {}, budgets = catalogue.budgets || {};
-    var priced = !!p.pricing;
+    var pricing = p.pricing || null;
+    var full = pricing && pricing.full;
+    var dep = pricing && pricing.deposit;
+    var priced = !!pricing && (Number.isInteger(full) || Number.isInteger(dep));
     var tag = p.test ? '<span class="pkg-tag pkg-tag--test">Test only</span>'
       : '<span class="pkg-tag">' + esc(regions[p.region] || p.region) + "</span>";
     var includes = (p.includes || []).map(function (i) { return "<li>" + esc(i) + "</li>"; }).join("");
     var price, actions;
+    var wa = '<a class="btn btn--outline btn--sm" href="' + esc(waBookHref(p.name)) + '" target="_blank" rel="noopener">Book on WhatsApp</a>';
     if (priced) {
-      var full = p.pricing.full, dep = p.pricing.deposit;
-      price = '<div class="pkg-price">' + (Number.isInteger(full) ? rand(full) : rand(dep)) +
-        ' <small>' + esc(p.pricing.basis || "") + "</small></div>" +
-        (Number.isInteger(dep) && Number.isInteger(full) ? '<div class="pkg-quote">Deposit ' + rand(dep) + "</div>" : "");
-      actions = (Number.isInteger(dep) ? '<button class="btn btn--outline btn--sm" data-pay="deposit" data-id="' + esc(p.id) + '">Pay deposit</button>' : "") +
-        (Number.isInteger(full) ? '<button class="btn btn--gold btn--sm" data-pay="full" data-id="' + esc(p.id) + '">Pay in full</button>' : "");
+      var show = Number.isInteger(full) ? full : dep;
+      var fromWord = pricing.from ? "From " : "";
+      price = '<div class="pkg-price">' + fromWord + rand(show) +
+        ' <small>' + esc(pricing.basis || "") + "</small></div>";
+      if (pricing.from) {
+        price += '<p class="pkg-note">Pay now charges this from price for one person. Pay deposit charges half of it.</p>';
+      } else if (Number.isInteger(dep) && Number.isInteger(full)) {
+        price += '<div class="pkg-quote">Deposit ' + rand(dep) + "</div>";
+      }
+      if (pricing.note) price += '<p class="pkg-note">' + esc(pricing.note) + "</p>";
+      actions = wa +
+        (Number.isInteger(dep) ? '<button class="btn btn--outline btn--sm" type="button" data-pay="deposit" data-id="' + esc(p.id) + '" aria-label="Pay deposit for ' + esc(p.name) + '">Pay deposit</button>' : "") +
+        (Number.isInteger(full) ? '<button class="btn btn--gold btn--sm" type="button" data-pay="full" data-id="' + esc(p.id) + '" aria-label="Pay now for ' + esc(p.name) + '">Pay now</button>' : "");
     } else {
-      price = '<div class="pkg-quote">Priced to your dates and group. Ask for a quote with live availability.</div>';
-      actions = '<a class="btn btn--gold btn--sm" href="#enquire" data-quote="' + esc(p.name) + '">Get a quote</a>';
+      price = '<div class="pkg-quote">Enquire for price</div>';
+      actions = wa + '<a class="btn btn--gold btn--sm" href="#enquire" data-quote="' + esc(p.name) + '">Enquire for price</a>';
     }
     return '<article class="pkg">' +
       '<div class="pkg-media"><img src="' + esc(p.image || "images/logo-banner.webp") + '" alt="" loading="lazy">' + tag + "</div>" +
@@ -228,6 +244,36 @@
           window.location.href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(lines.join("\n"));
           status.className = "form-status ok";
           status.textContent = "Your email app should open with your enquiry ready to send. If it doesn't, email " + EMAIL + " or WhatsApp +27 73 740 9310.";
+          submit.disabled = false;
+        });
+    });
+  });
+
+  /* ---------- Newsletter (Netlify Forms, form name "newsletter") ---------- */
+  document.querySelectorAll("[data-newsletter-form]").forEach(function (form) {
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var status = form.querySelector(".form-status");
+      var submit = form.querySelector('[type="submit"]');
+      var data = new FormData(form);
+      if (data.get("bot-field")) return;
+      submit.disabled = true;
+      status.className = "form-status";
+      status.textContent = "Sending…";
+      fetch("/", {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: new URLSearchParams(data).toString()
+      })
+        .then(function (r) {
+          if (!r.ok) throw new Error(String(r.status));
+          form.hidden = true;
+          var thanks = form.parentNode.querySelector(".newsletter-thanks");
+          if (thanks) thanks.hidden = false;
+        })
+        .catch(function () {
+          status.className = "form-status err";
+          status.textContent = "We couldn't sign you up just now. Email " + EMAIL + " and we'll add you.";
           submit.disabled = false;
         });
     });
