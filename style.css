@@ -112,17 +112,20 @@ p { margin: 0 0 1em; }
 .hero p.lead { max-width: 620px; margin: 0 auto 2rem; color: #ece6da; font-size: 1.05rem; }
 .hero-ctas { display: flex; flex-wrap: wrap; gap: .8rem; justify-content: center; }
 .hero-trust { margin-top: 2.2rem; display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem 1.4rem; font-size: .85rem; color: #d8cfbf; }
-.hero-trust span::before { content: "✦ "; color: var(--gold-light); }
+.hero-trust span { display: inline-flex; align-items: center; gap: .45rem; }
+.hero-trust span::before { content: ""; width: .4rem; height: .4rem; border-radius: 50%; background: var(--gold-light); flex: none; }
 
 /* Services */
 .grid { display: grid; gap: 1.25rem; }
 .services-grid { grid-template-columns: 1fr; }
 .service-card {
   background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
-  padding: 1.5rem; display: flex; flex-direction: column; transition: box-shadow .2s ease, transform .2s ease;
+  padding: 0; overflow: hidden; display: flex; flex-direction: column;
+  transition: box-shadow .2s ease, transform .2s ease;
 }
 .service-card:hover { box-shadow: var(--shadow); transform: translateY(-2px); }
-.service-icon { width: 46px; height: 46px; border-radius: 50%; background: var(--gold-soft); color: var(--gold); display: grid; place-items: center; font-size: 1.3rem; margin-bottom: 1rem; }
+.service-photo { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; background: var(--gold-soft); }
+.service-body { padding: 1.15rem 1.25rem 1.35rem; display: flex; flex-direction: column; flex: 1; }
 .service-card p { color: var(--muted); flex: 1; }
 .service-card a { color: var(--gold); font-weight: 600; text-decoration: none; }
 .service-card a:hover { text-decoration: underline; }
@@ -186,7 +189,7 @@ p { margin: 0 0 1em; }
 .corp { display: grid; gap: 2rem; align-items: center; }
 .corp-list { list-style: none; padding: 0; margin: 0 0 1.6rem; display: grid; gap: .7rem; }
 .corp-list li { padding-left: 1.6rem; position: relative; }
-.corp-list li::before { content: "✦"; color: var(--gold-light); position: absolute; left: 0; }
+.corp-list li::before { content: ""; width: .42rem; height: .42rem; border-radius: 50%; background: var(--gold-light); position: absolute; left: 0; top: .55em; }
 .corp-panel { background: #1b1915; border: 1px solid #3a3326; border-radius: var(--radius); padding: 1.6rem; }
 .corp-panel h3 { color: var(--gold-light); }
 .steps { counter-reset: s; list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; }
