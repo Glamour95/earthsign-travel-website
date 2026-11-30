@@ -119,6 +119,9 @@
     var region = f.get("region") || "", budget = f.get("budget") || "", len = f.get("length") || "";
     var list = (catalogue.packages || []).filter(function (p) {
       if (p.active === false) return false;
+      // Keep the test package in the catalogue so checkout can still price it,
+      // but do not show a card or pay button for it.
+      if (p.test) return false;
       if (region && p.region !== region) return false;
       if (budget && p.budget !== budget) return false;
       if (len && !lengthMatches(p, len)) return false;
