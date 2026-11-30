@@ -11,6 +11,7 @@ const crypto = require("crypto");
 const catalogue = require("../../data/packages.json");
 
 const YOCO_CHECKOUT_URL = "https://payments.yoco.com/api/checkouts";
+const PUBLIC_SITE = "https://earthsigntravel.co.za";
 const PAYMENT_TYPES = ["deposit", "full"];
 
 function json(statusCode, body) {
@@ -22,12 +23,11 @@ function json(statusCode, body) {
 }
 
 function siteUrl(event) {
-  // SITE_URL lets you force the public domain; Netlify sets URL automatically.
-  const configured = process.env.SITE_URL || process.env.URL;
-  if (configured) return configured.replace(/\/$/, "");
-  const host = (event.headers && (event.headers.host || event.headers.Host)) || "localhost:8888";
-  const proto = host.startsWith("localhost") || host.startsWith("127.") ? "http" : "https";
-  return `${proto}://${host}`;
+  // Yoco return pages stay on the live site. Netlify's URL is often still
+  // https://earthsigntravelagency.netlify.app, including on deploy previews.
+  const host = (event.headers && (event.headers.host || event.headers.Host)) || "";
+  if (host.startsWith("localhost") || host.startsWith("127.")) return `http://${host}`;
+  return PUBLIC_SITE;
 }
 
 function findPrice(packageId, paymentType) {
@@ -82,7 +82,7 @@ exports.handler = async (event) => {
       packageName: pkg.name,
       paymentType,
       priceBasis: (pkg.pricing && pkg.pricing.basis) || "",
-      source: "earthsigntravels.co.za",
+      source: "earthsigntravel.co.za",
     },
   };
 
@@ -111,3 +111,5 @@ exports.handler = async (event) => {
 
 // Exported for tests and scripts.
 exports.findPrice = findPrice;
+exports.siteUrl = siteUrl;
+exports.PUBLIC_SITE = PUBLIC_SITE;
