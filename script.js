@@ -7,7 +7,7 @@
 (function () {
   "use strict";
 
-  var EMAIL = "earthsignlistings@gmail.com";
+  var EMAIL = "bookings@earthsigntravel.co.za";
   var WHATSAPP = "27737409310";
   var CHECKOUT_ENDPOINT = "/api/create-checkout";
 
@@ -119,6 +119,9 @@
     var region = f.get("region") || "", budget = f.get("budget") || "", len = f.get("length") || "";
     var list = (catalogue.packages || []).filter(function (p) {
       if (p.active === false) return false;
+      // Keep the test package in the catalogue so checkout can still price it,
+      // but do not show a card or pay button for it.
+      if (p.test) return false;
       if (region && p.region !== region) return false;
       if (budget && p.budget !== budget) return false;
       if (len && !lengthMatches(p, len)) return false;
@@ -197,8 +200,8 @@
 
   /* ---------- Enquiry forms ----------
      On Netlify, submissions go to Netlify Forms (set email notifications to
-     earthsignlistings@gmail.com in the Netlify dashboard). If the POST fails
-     (e.g. while still hosted on GitHub Pages), we open a pre-filled email. */
+     bookings@earthsigntravel.co.za in the Netlify dashboard). If the POST fails,
+     we open a pre-filled email to that address. */
   document.querySelectorAll("[data-enquiry-form]").forEach(function (form) {
     form.addEventListener("submit", function (e) {
       e.preventDefault();

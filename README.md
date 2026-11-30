@@ -7,7 +7,7 @@ The website for Earthsign Travel Agency at [earthsigntravels.co.za](https://eart
 It's a fast static site (plain HTML, CSS and JavaScript, no build step). Two small Netlify Functions take card payments through **Yoco Checkout**.
 
 Contact details used on the site:
-- Email: earthsignlistings@gmail.com
+- Email: bookings@earthsigntravel.co.za
 - Call: +27 79 199 4049
 - WhatsApp: +27 73 740 9310
 
@@ -121,8 +121,8 @@ Make sure the domain stays renewed at GoDaddy, or the site and all payment links
 
 ### 6. Enquiry form emails
 The enquiry forms use **Netlify Forms** (no server needed). Netlify detects them on deploy.
-In Netlify: **Forms > Form notifications > Add notification > Email notification**, and send to `earthsignlistings@gmail.com` for the forms `enquiry` (home page) and `corporate-enquiry` (corporate page). Submissions are also listed under **Forms**.
-If a form can't post (for example while the site is still on GitHub Pages), the visitor's email app opens with the enquiry filled in, addressed to earthsignlistings@gmail.com.
+In Netlify: **Forms > Form notifications > Add notification > Email notification**, and send to `bookings@earthsigntravel.co.za` for the forms `enquiry` (home page) and `corporate-enquiry` (corporate page). Submissions are also listed under **Forms**.
+If a form can't post, the visitor's email app opens with the enquiry filled in, addressed to bookings@earthsigntravel.co.za.
 
 ---
 
