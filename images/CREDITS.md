@@ -68,3 +68,55 @@ These were already in `images/` and are reused on the service cards. This reposi
 | `zanzibar-dhow.webp` | Island & international escapes |
 | `romantic-pool.webp` | Romantic escapes |
 | `safari.jpg` | Incentive & safari trips |
+
+## Added for car hire, visa, conference, shuttles, group outings and cruises
+
+These cards were added on the services and cruises branches. Each emoji icon is a local photo now. Crops leave out a dashboard screen and a ship name on a stern, and the pictures show no supplier, lodge or operator name.
+
+### `service-car-hire.webp`
+
+Used for Car hire. Cropped to leave out the dashboard screen on the right of the original.
+
+- Source: https://images.unsplash.com/photo-1449965408869-eaa3f722e40d
+- Photographer: not named on a page that pairs this image address with a name
+- Licence: Unsplash License, https://unsplash.com/license
+
+### `service-visa.webp`
+
+Used for Visa assistance.
+
+- Source: https://images.unsplash.com/photo-1450101499163-c8848c66ca85
+- Photographer: not named on a page that pairs this image address with a name
+- Licence: Unsplash License, https://unsplash.com/license
+
+### `service-conference-event.webp`
+
+Used for Conference & event travel. The corporate Conferences & events card still uses `service-conference.webp`.
+
+- Source: https://images.unsplash.com/photo-1511578314322-379afb476865
+- Photographer: not named on a page that pairs this image address with a name
+- Licence: Unsplash License, https://unsplash.com/license
+
+### `service-shuttles.webp`
+
+Used for Shuttles.
+
+- Source: https://images.unsplash.com/photo-1530521954074-e64f6810b32d
+- Photographer: not named on a page that pairs this image address with a name
+- Licence: Unsplash License, https://unsplash.com/license
+
+### `service-group-outings.webp`
+
+Used for Group outings.
+
+- Source: https://images.unsplash.com/photo-1511632765486-a01980e01a18
+- Photographer: not named on a page that pairs this image address with a name
+- Licence: Unsplash License, https://unsplash.com/license
+
+### `service-cruises.webp`
+
+Used for Cruises. Cropped to the upper decks and the sky, leaving out the ship name on the stern.
+
+- Source: https://images.unsplash.com/photo-1559599746-8823b38544c6
+- Photographer: not named on a page that pairs this image address with a name
+- Licence: Unsplash License, https://unsplash.com/license
