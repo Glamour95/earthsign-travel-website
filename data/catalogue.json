@@ -1,0 +1,1754 @@
+{
+  "business": "Earthsign Travel, trading name of EARTHSIGN ENTERPRIZE (PTY) LTD, Phalaborwa",
+  "generated": "1 December 2026 (Africa/Johannesburg)",
+  "currency": "ZAR",
+  "cta": "Request a quote",
+  "contacts": {
+    "email": "bookings@earthsigntravel.co.za",
+    "website": "https://earthsigntravel.co.za",
+    "tel": "079 199 4049",
+    "whatsapp": "073 740 9310",
+    "handle": "@earthsigntravels"
+  },
+  "disclaimer": "Prices are all-in Earthsign 'from' prices for the stay or outing as described, already including our fee. They are indicative and subject to availability, the room or departure, and the supplier confirming the rate for your dates. A 50% EFT deposit secures the booking once we have confirmed availability. Park conservation and reserve-entry fees are included only where the package says so, and those official fees are passed through at cost. Flights are priced on request and are not inside the land totals unless a package says otherwise.",
+  "notes_for_developer": "Drop each object into a package card: title, slug, from_price_display, nights, duration_label, itinerary, inclusions, exclusions, and a 'Request a quote' button pointing to bookings@earthsigntravel.co.za or a quote form on https://earthsigntravel.co.za. Do not show lodge or camp names, supplier rates, supplier contacts, booking links or per-item prices. Do not publish cards where do_not_publish is true until the price is locked. Every from-price already includes Earthsign's fee. Add the indicative_note under the price.",
+  "packages": [
+    {
+      "id": "H01",
+      "slug": "bush-honeymoon-kruger-limpopo",
+      "title": "Kruger and Limpopo bush honeymoon",
+      "category": "honeymoon",
+      "destination": "Private Big Five reserve near Hoedspruit, Greater Kruger",
+      "nights": 3,
+      "duration_label": "3 nights / 4 days, for two people sharing",
+      "from_price_per_person": 62200,
+      "from_price_display": "From R62,200 per person sharing",
+      "price_basis": "Per person sharing, two people. Land only.",
+      "alternate_prices": [
+        "From R62,200 per person sharing (R124,400 for two) for travel from 5 January 2027 through 30 June 2027",
+        "From R65,950 per person sharing (R131,900 for two) for peak dates 20 December 2026 to 4 January 2027"
+      ],
+      "price_status": "unconfirmed",
+      "price_locked": false,
+      "do_not_publish": false,
+      "indicative_note": "Indicative, subject to availability and the lodge confirming the suite and the rate for your dates.",
+      "best_window": "Market the from-price for travel from 5 January 2027. Peak 20 Dec 2026–4 Jan 2027 is a higher figure.",
+      "audience": "Couples, honeymoons",
+      "itinerary": [
+        "Day 1. Arrive at Hoedspruit Airport, or drive in, and settle into your suite on a private Big Five reserve. Afternoon or evening safari, then dinner at the lodge.",
+        "Day 2. Morning safari or a guided bush walk, a slow late breakfast, and time at the lodge. Afternoon or evening safari, then dinner.",
+        "Day 3. Another morning safari, a quiet day between drives, and a last afternoon or evening safari and dinner.",
+        "Day 4. Breakfast, and a transfer back to the airport or the start of your onward journey."
+      ],
+      "inclusions": [
+        "Suite for two for three nights",
+        "Breakfast, lunch and dinner each day",
+        "Selected local and premium drinks",
+        "Two safaris a day",
+        "A guided bush walk",
+        "Hoedspruit Airport transfers for fly-in guests",
+        "The reserve conservation levy for both of you for the three nights"
+      ],
+      "exclusions": [
+        "Flights to Hoedspruit (priced on request)",
+        "Spa treatments",
+        "Private vehicles and anything not listed"
+      ],
+      "cta": "Request a quote",
+      "contacts": {
+        "email": "bookings@earthsigntravel.co.za",
+        "website": "https://earthsigntravel.co.za",
+        "tel": "079 199 4049",
+        "whatsapp": "073 740 9310",
+        "handle": "@earthsigntravels"
+      }
+    },
+    {
+      "id": "H02",
+      "slug": "panorama-route-honeymoon",
+      "title": "Mpumalanga Panorama Route romance",
+      "category": "honeymoon",
+      "destination": "Hazyview and the Panorama Route, Mpumalanga",
+      "nights": 3,
+      "duration_label": "3 nights / 4 days, for two people sharing",
+      "from_price_per_person": 9882,
+      "from_price_display": "From R9,882 per person sharing",
+      "price_basis": "Per person sharing, two people (R19,763 for two). Land only.",
+      "alternate_prices": [],
+      "price_status": "unconfirmed",
+      "price_locked": false,
+      "do_not_publish": false,
+      "indicative_note": "Indicative, subject to the inn confirming the honeymoon garden room (or another garden room with a double bed at the same published garden-room rate) and the tour operator confirming the date.",
+      "best_window": "December 2026–January 2027, on the inn’s published tariff through October 2028.",
+      "audience": "Couples, honeymoons",
+      "itinerary": [
+        "Day 1. Arrive in Hazyview and check in to your honeymoon garden room (superking bed, garden daybed or hammock, and an outside shower). A quiet afternoon in the garden, then dinner at the inn.",
+        "Day 2. Full-day guided Panorama Route tour, collected from the inn in the morning. Stops at Blyde River Canyon and the Three Rondavels, God’s Window, The Pinnacle, and Lisbon and Berlin Falls, with a lunch break in Graskop (lunch is on your own account). Back at the inn for dinner.",
+        "Day 3. A slow honeymoon day at the inn, or a self-drive in the Lowveld if you prefer. Dinner is not prepaid on this night, so you can eat at the inn or go out.",
+        "Day 4. Breakfast, and departure."
+      ],
+      "inclusions": [
+        "Three nights in a honeymoon garden room for two",
+        "Breakfast each morning",
+        "Two dinners at the inn",
+        "Full-day Panorama Route tour for two, including entrance fees, a guide and a driver, with pickup and drop-off at the inn"
+      ],
+      "exclusions": [
+        "Lunch on the tour day",
+        "Drinks and a third dinner",
+        "Kruger park entry",
+        "Optional extras such as the gorge lift at Graskop (can be added once we have your dates)"
+      ],
+      "cta": "Request a quote",
+      "contacts": {
+        "email": "bookings@earthsigntravel.co.za",
+        "website": "https://earthsigntravel.co.za",
+        "tel": "079 199 4049",
+        "whatsapp": "073 740 9310",
+        "handle": "@earthsigntravels"
+      }
+    },
+    {
+      "id": "H03",
+      "slug": "cape-town-winelands-honeymoon",
+      "title": "Cape Town and the Winelands honeymoon",
+      "category": "honeymoon",
+      "destination": "Constantia, Cape Town, and Stellenbosch Winelands",
+      "nights": 4,
+      "duration_label": "4 nights / 5 days, for two people sharing",
+      "from_price_per_person": 20313,
+      "from_price_display": "From R20,313 per person sharing",
+      "price_basis": "Per person sharing, two people. Land only; flights, car hire and transfers on request.",
+      "alternate_prices": [
+        "From R20,313 per person sharing (R40,626 for two) for 15 January to 28 February 2027",
+        "From R20,944 per person sharing (R41,887 for two) for 20 December 2026 to 14 January 2027"
+      ],
+      "price_status": "unconfirmed",
+      "price_locked": false,
+      "do_not_publish": false,
+      "indicative_note": "Indicative, subject to both stays confirming the rooms for your dates.",
+      "best_window": "Market the from-price for 15 Jan–28 Feb 2027. Festive dates are the higher figure.",
+      "audience": "Couples, honeymoons",
+      "itinerary": [
+        "Day 1. Arrive in Cape Town and check in to a boutique stay in the Constantia valley. Evening at leisure.",
+        "Day 2. A Cape Town day — Table Mountain, the Atlantic seaboard or the city — at your own pace. Overnight again in Constantia.",
+        "Day 3. A scenic drive over Helshoogte into Stellenbosch, and check in at a wine-estate stay. Afternoon at leisure among the vines.",
+        "Day 4. A slow Winelands day around Stellenbosch and Franschhoek, tasting and lingering where you like. Overnight on the estate.",
+        "Day 5. Breakfast, and departure from Cape Town."
+      ],
+      "inclusions": [
+        "Two nights in a boutique Constantia stay and two nights on a Stellenbosch wine estate, for two people",
+        "Breakfast at both stays",
+        "Selected beverages at the Constantia stay",
+        "The Stellenbosch tourism levy on the wine-estate nights"
+      ],
+      "exclusions": [
+        "Flights, airport transfers and car hire (priced on request)",
+        "Lunches, dinners and wine tastings",
+        "Cape Town activities such as Table Mountain tickets"
+      ],
+      "cta": "Request a quote",
+      "contacts": {
+        "email": "bookings@earthsigntravel.co.za",
+        "website": "https://earthsigntravel.co.za",
+        "tel": "079 199 4049",
+        "whatsapp": "073 740 9310",
+        "handle": "@earthsigntravels"
+      }
+    },
+    {
+      "id": "H04",
+      "slug": "mozambique-beach-honeymoon",
+      "title": "Mozambique beach honeymoon",
+      "category": "honeymoon",
+      "destination": "Vilankulo coast, opposite the Bazaruto Archipelago, Mozambique",
+      "nights": 5,
+      "duration_label": "5 nights / 6 days, for two people sharing",
+      "from_price_per_person": 15074,
+      "from_price_display": "From R15,074 per person sharing",
+      "price_basis": "Per person sharing, two people (R30,147 for two). Land only; flights on request. Rand total uses the mid-market US dollar rate on 30 November 2026 and will be reconfirmed at the rate of the day when we issue your quote.",
+      "alternate_prices": [
+        "From R15,074 per person sharing for travel from 6 January 2027, and other 2027 dates outside 16 December to 5 January",
+        "Stays over 16 December 2026 to 5 January 2027 are a price on request"
+      ],
+      "price_status": "unconfirmed",
+      "price_locked": false,
+      "do_not_publish": false,
+      "indicative_note": "Indicative, subject to the lodge confirming the bungalow and that the honeymoon special applies to your dates. Recast the rand total at the rate of the day before a client quote goes out.",
+      "best_window": "From 6 January 2027 (the published stay-five-pay-four honeymoon offer does not apply 16 Dec–5 Jan).",
+      "audience": "Couples, honeymoons",
+      "itinerary": [
+        "Day 1. Fly into Vilankulo (flights priced once we have your dates). The lodge meets you at the airport, you are welcomed with iced tea, and you settle into a deluxe beach bungalow. A short arrival massage is included. Beach afternoon; dinner on your own account.",
+        "Days 2, 3 and 4. Slow beach days: breakfast at the lodge, swimming, and the non-motorised water sports that come with the stay. A dhow trip, snorkelling or a day in the Bazaruto Archipelago can be added — we will price those once we know.",
+        "Day 5. A last full day on the beach, and a last night at the lodge.",
+        "Day 6. Transfer back to Vilankulo Airport, and your flight home."
+      ],
+      "inclusions": [
+        "Five nights in a deluxe beach bungalow for two (published stay-five-pay-four honeymoon offer)",
+        "Daily breakfast",
+        "Return lodge transfers at Vilankulo Airport on LAM or Airlink flights",
+        "Tourism tax",
+        "Non-motorised water sports",
+        "Welcome iced tea, Wi-Fi, and a 15-minute arrival massage each"
+      ],
+      "exclusions": [
+        "International flights (priced on request)",
+        "Lunches, dinners and premium coffee",
+        "Visas or any border fees, and travel insurance",
+        "Optional boat or island excursions"
+      ],
+      "cta": "Request a quote",
+      "contacts": {
+        "email": "bookings@earthsigntravel.co.za",
+        "website": "https://earthsigntravel.co.za",
+        "tel": "079 199 4049",
+        "whatsapp": "073 740 9310",
+        "handle": "@earthsigntravels"
+      }
+    },
+    {
+      "id": "H05",
+      "slug": "bali-honeymoon",
+      "title": "Bali honeymoon — jungle and beach",
+      "category": "honeymoon",
+      "destination": "Ubud and Legian, Bali",
+      "nights": 7,
+      "duration_label": "7 nights / 8 days, for two people sharing",
+      "from_price_per_person": null,
+      "from_price_display": "Price on request",
+      "price_basis": "Enquire for your honeymoon price. Official public rack rates for these resorts were not published as a 2026/27 tariff when this pack was priced, and international flights move with the date.",
+      "alternate_prices": [],
+      "price_status": "on_request",
+      "price_locked": false,
+      "do_not_publish": false,
+      "indicative_note": "Do not invent a from-price. We will build one all-in figure once you give us a window.",
+      "best_window": "Dates and flights confirmed first.",
+      "audience": "Couples, honeymoons",
+      "itinerary": [
+        "Day 1. Arrive at Ngurah Rai International Airport in Denpasar and transfer up to a jungle resort in Ubud. Evening at leisure.",
+        "Day 2. A gentle Ubud day: rice terraces, a temple, and time at the resort.",
+        "Day 3. A freer day in and around Ubud — a swing over the jungle, a walk, or a spa morning, as you wish. Overnight in Ubud.",
+        "Day 4. Transfer down to a west-coast beach resort in Legian and a first afternoon on the beach.",
+        "Day 5. A beach day at Legian, with a spa or a sunset if you want one.",
+        "Day 6. A boat or island day if you would like one, or another slow day by the sea. Overnight in Legian.",
+        "Day 7. A last full day on the coast.",
+        "Day 8. Breakfast, a short transfer to the airport, and your flight home."
+      ],
+      "inclusions": [
+        "The confirmed quote will cover the seven-night stay for two, airport and inter-resort transfers, and return flights from South Africa, as one all-in package price",
+        "Meals, activities and visas will be spelled out on that quote"
+      ],
+      "exclusions": [
+        "Anything not listed on the confirmed quote (typically some meals, activities and visas until we price them in)"
+      ],
+      "cta": "Request a quote",
+      "contacts": {
+        "email": "bookings@earthsigntravel.co.za",
+        "website": "https://earthsigntravel.co.za",
+        "tel": "079 199 4049",
+        "whatsapp": "073 740 9310",
+        "handle": "@earthsigntravels"
+      }
+    },
+    {
+      "id": "F01",
+      "slug": "kruger-family-self-drive",
+      "title": "Kruger family self-drive from Phalaborwa",
+      "category": "festive-stay",
+      "destination": "Beside the Phalaborwa Gate, Kruger National Park",
+      "nights": 3,
+      "duration_label": "3 nights / 4 days, family of four",
+      "from_price_per_person": 2990,
+      "from_price_display": "From R2,990 per person sharing",
+      "price_basis": "Per person sharing for a family of four, or from R11,960 for the family, for the three-night stay as described. Based on two South African adults and two children aged 2–11, plus three days of official Kruger conservation fees at cost.",
+      "alternate_prices": [
+        "From R11,960 for a family of four"
+      ],
+      "price_status": "unconfirmed",
+      "price_locked": false,
+      "do_not_publish": false,
+      "indicative_note": "Indicative, subject to availability. We will confirm the chalet, the dates and the total in writing before we send an invoice. If your family is not travelling on South African park fees, or your dates fall outside the usual festive three-night window, we will adjust the total at the official rates before you pay.",
+      "best_window": "Christmas week (a three-night stay from 22–28 December) or another 3-night high-season festive window.",
+      "audience": "Families",
+      "itinerary": [
+        "Day 1 — Arrive and settle in. Check in from 15:00 at a two-bedroom self-catering chalet almost at the Kruger gate. Unpack, take a swim, and ease into the evening around the braai.",
+        "Day 2 — A full day in Kruger. An early start through Phalaborwa Gate and a slow self-drive day in the north-central park — the Letaba and Olifants roads are a natural loop from this gate. Pack a picnic, take your time, and be back at the chalet before the evening settles.",
+        "Day 3 — Another Kruger morning, or a slower day. Go back in for a second morning if you like, or keep it closer to camp: a shorter drive, a late breakfast, and a last unhurried evening outside.",
+        "Day 4 — Checkout and home. Checkout is by 11:00. If gate times allow, some families enjoy a short last look at the park on the way out."
+      ],
+      "inclusions": [
+        "Three nights in a two-bedroom self-catering chalet for four",
+        "Three days of Kruger park entry for two South African adults and two children aged 2–11"
+      ],
+      "exclusions": [
+        "Fuel, food and drinks",
+        "Guided drives",
+        "Park fees for non-South African guests (recalculated at official rates)"
+      ],
+      "cta": "Request a quote",
+      "contacts": {
+        "email": "bookings@earthsigntravel.co.za",
+        "website": "https://earthsigntravel.co.za",
+        "tel": "079 199 4049",
+        "whatsapp": "073 740 9310",
+        "handle": "@earthsigntravels"
+      }
+    },
+    {
+      "id": "F02",
+      "slug": "hazyview-family-stay",
+      "title": "Budget-friendly Hazyview family stay",
+      "category": "festive-stay",
+      "destination": "Hazyview, Greater Kruger, Mpumalanga",
+      "nights": 3,
+      "duration_label": "3 nights, family of four (two adults and two children under 16)",
+      "from_price_per_person": 3450,
+      "from_price_display": "From R3,450 per person sharing",
+      "price_basis": "Per person sharing for a family of four, or from R13,800 for the family. Bed and breakfast. Promotional from-price is rounded up from the exact working total of R13,775.",
+      "alternate_prices": [
+        "From R13,800 for a family of four"
+      ],
+      "price_status": "unconfirmed",
+      "price_locked": false,
+      "do_not_publish": false,
+      "indicative_note": "Indicative, subject to the inn confirming the suite, your dates, and the child policy for breakfast.",
+      "best_window": "December 2026–January 2027. No festive minimum was printed on the tariff sheet.",
+      "audience": "Families",
+      "itinerary": [
+        "Day 1. Arrive in Hazyview and check in to a two-bedroom hillside suite, bed and breakfast. A quiet first afternoon, with southern Kruger and the Panorama within easy reach.",
+        "Day 2. A self-drive into southern Kruger, or a slower Lowveld day from the inn (park entry and dinners are not included, and can be added once we know your plans).",
+        "Day 3. A free day: another park morning, a Panorama outing, or time at the inn.",
+        "Day 4. Breakfast and departure."
+      ],
+      "inclusions": [
+        "Three nights in a two-bedroom hillside suite for two adults and two children under 16",
+        "Breakfast each morning"
+      ],
+      "exclusions": [
+        "Dinners",
+        "Kruger park entry and activities",
+        "Drinks and extras"
+      ],
+      "cta": "Request a quote",
+      "contacts": {
+        "email": "bookings@earthsigntravel.co.za",
+        "website": "https://earthsigntravel.co.za",
+        "tel": "079 199 4049",
+        "whatsapp": "073 740 9310",
+        "handle": "@earthsigntravels"
+      }
+    },
+    {
+      "id": "F03",
+      "slug": "phalaborwa-christmas-getaway",
+      "title": "Phalaborwa Christmas getaway",
+      "category": "festive-stay",
+      "destination": "Phalaborwa, about a kilometre from the Kruger gate",
+      "nights": 3,
+      "duration_label": "3 nights, family of four",
+      "from_price_per_person": 8000,
+      "from_price_display": "From R8,000 per person sharing",
+      "price_basis": "Per person sharing for a family of four, or from R32,000 for the family. Promotional from-price is rounded up from the exact working total of R31,850. Kruger entry and lodge activities are not included.",
+      "alternate_prices": [
+        "From R32,000 for a family of four"
+      ],
+      "price_status": "unconfirmed",
+      "price_locked": false,
+      "do_not_publish": false,
+      "indicative_note": "Indicative, subject to the lodge confirming the family rondavel, what is included in the rate, and festive availability.",
+      "best_window": "A named 3-night festive window in December 2026 / early January 2027.",
+      "audience": "Families",
+      "itinerary": [
+        "Day 1. Arrive in Phalaborwa and check in to a family rondavel in tropical gardens about a kilometre from the Phalaborwa Gate. A relaxed first afternoon at the pool.",
+        "Day 2. A Kruger self-drive or a guided morning (park entry and activities are not in this total — we will add them once we know your plans), then a quiet evening at the lodge.",
+        "Day 3. Another park morning, or a slower day in the gardens.",
+        "Day 4. Breakfast (if included in the confirmed rate) and departure."
+      ],
+      "inclusions": [
+        "Three nights in a family rondavel sleeping four, in tropical gardens near the Phalaborwa Gate"
+      ],
+      "exclusions": [
+        "Kruger park entry",
+        "Lodge safari packages, lunches and dinners unless the confirmed rate includes breakfast (to be confirmed)"
+      ],
+      "cta": "Request a quote",
+      "contacts": {
+        "email": "bookings@earthsigntravel.co.za",
+        "website": "https://earthsigntravel.co.za",
+        "tel": "079 199 4049",
+        "whatsapp": "073 740 9310",
+        "handle": "@earthsigntravels"
+      }
+    },
+    {
+      "id": "F04",
+      "slug": "group-festive-stay",
+      "title": "Group festive stay near the Kruger gate",
+      "category": "festive-stay",
+      "destination": "Beside the Phalaborwa Gate, Kruger National Park",
+      "nights": 3,
+      "duration_label": "3 nights, group of 12",
+      "from_price_per_person": 3020,
+      "from_price_display": "From R3,020 per person sharing",
+      "price_basis": "Per person sharing for a group of 12 South African adults, or from R36,240 for the group. Promotional from-price is rounded up from the exact working total of R36,140. Includes three days of official Kruger conservation fees at cost.",
+      "alternate_prices": [
+        "From R36,240 for the group of 12"
+      ],
+      "price_status": "unconfirmed",
+      "price_locked": false,
+      "do_not_publish": false,
+      "indicative_note": "Indicative, subject to the resort confirming three chalets for the same dates. If your group includes children or guests who are not South African, we will adjust the park-entry part of the total at the official fees before we confirm.",
+      "best_window": "Christmas week, 3-night stay.",
+      "audience": "Groups, friends, stokvels, clubs",
+      "itinerary": [
+        "Day 1. Arrive and check in to three two-bedroom self-catering chalets held together as one booking, almost at the Phalaborwa Gate. Unpack, swim and braai.",
+        "Day 2. A full self-drive day in Kruger as a group. Pack a picnic and be back before the evening settles.",
+        "Day 3. Another park morning, or a slower day around the chalets.",
+        "Day 4. Checkout and home."
+      ],
+      "inclusions": [
+        "Three nights in three two-bedroom self-catering chalets for twelve people",
+        "Three days of Kruger park entry for twelve South African adults"
+      ],
+      "exclusions": [
+        "Fuel, food and activities",
+        "Extra chalets",
+        "Park fees for children or non-South African guests (recalculated at official rates)"
+      ],
+      "cta": "Request a quote",
+      "contacts": {
+        "email": "bookings@earthsigntravel.co.za",
+        "website": "https://earthsigntravel.co.za",
+        "tel": "079 199 4049",
+        "whatsapp": "073 740 9310",
+        "handle": "@earthsigntravels"
+      }
+    },
+    {
+      "id": "F05",
+      "slug": "hoedspruit-new-year-family-safari",
+      "title": "Hoedspruit New Year family safari",
+      "category": "festive-stay",
+      "destination": "Private Big Five reserve near Hoedspruit, Greater Kruger",
+      "nights": 2,
+      "duration_label": "2 nights, family of four (two adults and two children under 12)",
+      "from_price_per_person": 32000,
+      "from_price_display": "From R32,000 per person sharing",
+      "price_basis": "Per person sharing for a family of four, or R128,000 for the family, for the two-night stay. Fully hosted.",
+      "alternate_prices": [
+        "R128,000 for the family of four"
+      ],
+      "price_status": "unconfirmed",
+      "price_locked": false,
+      "do_not_publish": false,
+      "indicative_note": "Indicative, subject to the lodge confirming the family suite over New Year. This is a valid luxury option; it was not one of the four promotional ‘from’ prices for this week’s festive push.",
+      "best_window": "New Year peak, 20 December 2026 to 4 January 2027. Peak dates are often constrained.",
+      "audience": "Families",
+      "itinerary": [
+        "Day 1. Arrive at Hoedspruit Airport, or drive in, and settle into a luxury family suite on a private Big Five reserve. Afternoon or evening safari, then dinner at the lodge.",
+        "Day 2. Morning safari or a guided bush walk, a slow late breakfast, and a second safari at dusk. Dinner at the lodge.",
+        "Day 3. Breakfast, and a transfer back to the airport or the start of your onward journey."
+      ],
+      "inclusions": [
+        "Two nights in a luxury family suite for two adults and two children under 12",
+        "Breakfast, lunch and dinner",
+        "Two safaris a day and a guided bush walk",
+        "Selected local and premium drinks",
+        "Hoedspruit Airport transfers for fly-in guests"
+      ],
+      "exclusions": [
+        "Flights",
+        "Private vehicle supplements, spa treatments, and anything not listed"
+      ],
+      "cta": "Request a quote",
+      "contacts": {
+        "email": "bookings@earthsigntravel.co.za",
+        "website": "https://earthsigntravel.co.za",
+        "tel": "079 199 4049",
+        "whatsapp": "073 740 9310",
+        "handle": "@earthsigntravels"
+      }
+    },
+    {
+      "id": "S01",
+      "slug": "phalaborwa-family-safari",
+      "title": "Phalaborwa family safari",
+      "category": "family-safari",
+      "destination": "Phalaborwa and Kruger National Park",
+      "nights": 3,
+      "duration_label": "3 nights / 4 days, two South African adults and two children aged 6-11",
+      "from_price_per_person": 10275,
+      "from_price_display": "From R10,275 per person sharing",
+      "price_basis": "Per person sharing for a family of four, or R41,100 for the family. Uses 2026 activity prices. If the children's ages differ, or your dates fall in 2027, we will requote.",
+      "alternate_prices": [
+        "R41,100 for two South African adults and two children aged 6-11"
+      ],
+      "price_status": "unconfirmed",
+      "price_locked": false,
+      "do_not_publish": false,
+      "indicative_note": "Indicative, subject to availability. This itinerary was first shaped as a recommendations pack (dates not yet confirmed). A formal quote follows once dates and ages are confirmed.",
+      "best_window": "Outside the busiest 20 December-4 January window is easier; festive dates are possible but must be confirmed.",
+      "audience": "Families with children aged 6-11",
+      "itinerary": [
+        "Day 1. Arrive, check in to a family rondavel lodge in tropical gardens about a kilometre from the Phalaborwa Gate, and spend a gentle first afternoon at the pool. Early dinner and an early night. A late-afternoon river cruise can be added only if a child price is confirmed.",
+        "Day 2. Full-day Kruger game drive, with pickup from the lodge. Ask for a stop at the Masorini ruins if timing allows. That day's Kruger park fee is included.",
+        "Day 3. A conservation morning at a wildlife centre near Hoedspruit (driving tour). Picnic or a simple lunch, then return to the lodge for the pool and a relaxed dinner. Transfers to the centre are not included and will be added once we have your dates.",
+        "Day 4. Breakfast and departure, or a short self-drive to Phalaborwa Gate after opening if you still have time. There is no late entry at this gate."
+      ],
+      "inclusions": [
+        "Three nights in a family rondavel, breakfast included",
+        "A full-day Kruger game drive for two adults and two children, with pickup from the lodge and that day's Kruger park fee included",
+        "A standard driving tour at a wildlife conservation centre near Hoedspruit for two adults and two children",
+        "Our booking arrangements"
+      ],
+      "exclusions": [
+        "Transfers to the conservation centre (added once we have your dates)",
+        "Dinners, drinks and gratuities",
+        "Optional extras such as a river cruise, a sunrise balloon flight, or an elephant morning"
+      ],
+      "cta": "Request a quote",
+      "contacts": {
+        "email": "bookings@earthsigntravel.co.za",
+        "website": "https://earthsigntravel.co.za",
+        "tel": "079 199 4049",
+        "whatsapp": "073 740 9310",
+        "handle": "@earthsigntravels"
+      }
+    },
+    {
+      "id": "S02",
+      "slug": "phalaborwa-couple-safari",
+      "title": "Phalaborwa couple safari",
+      "category": "family-safari",
+      "destination": "Phalaborwa and Kruger National Park",
+      "nights": 3,
+      "duration_label": "3 nights / 4 days, for two South African adults",
+      "from_price_per_person": 11338,
+      "from_price_display": "From R11,338 per person sharing",
+      "price_basis": "Per person sharing, two people (R22,675 for two). Uses 2026 activity prices. If your dates fall in 2027, we will requote.",
+      "alternate_prices": [
+        "R22,675 for two South African adults"
+      ],
+      "price_status": "unconfirmed",
+      "price_locked": false,
+      "do_not_publish": false,
+      "indicative_note": "Indicative, subject to availability. First shaped as a recommendations pack (dates not yet confirmed).",
+      "best_window": "Year-round, with live availability to confirm. Balloon add-on is not available 22 Dec 2026-4 Jan 2027.",
+      "audience": "Couples",
+      "itinerary": [
+        "Day 1. Arrive in Phalaborwa and check in to a thatched luxury rondavel from 14:00. Late-afternoon sundowner cruise on the Olifants River (15:00 departure). Dinner on your own account unless we add meals.",
+        "Day 2. Full-day open-vehicle Kruger safari, with an early pickup from the lodge and that day's park fee included. Ask the guide to include the Masorini ruins if the day's sightings and timing allow. Evening at leisure.",
+        "Day 3. A slower day at the lodge. A sunrise balloon flight (outside 22 December 2026 to 4 January 2027), a spa morning, or a private dinner can be added and the total revised.",
+        "Day 4. Breakfast and departure, or a short self-drive to Phalaborwa Gate after it opens."
+      ],
+      "inclusions": [
+        "Three nights in a luxury rondavel, breakfast included",
+        "An Olifants River sundowner cruise for two",
+        "A full-day Kruger game drive for two, with pickup from the lodge and that day's Kruger park fee included",
+        "Our booking arrangements"
+      ],
+      "exclusions": [
+        "Dinners, drinks, gratuities and spa treatments",
+        "Optional extras such as a sunrise balloon flight or a Blyde Dam cruise"
+      ],
+      "cta": "Request a quote",
+      "contacts": {
+        "email": "bookings@earthsigntravel.co.za",
+        "website": "https://earthsigntravel.co.za",
+        "tel": "079 199 4049",
+        "whatsapp": "073 740 9310",
+        "handle": "@earthsigntravels"
+      }
+    },
+    {
+      "id": "S03",
+      "slug": "kruger-rest-camp-family-stay",
+      "title": "Kruger rest-camp family stay",
+      "category": "family-safari",
+      "destination": "Inside Kruger National Park, entered through Phalaborwa Gate",
+      "nights": 3,
+      "duration_label": "3 nights / 4 days, family itinerary",
+      "from_price_per_person": null,
+      "from_price_display": "Price on request",
+      "price_basis": "Rest camps inside the park do not publish a public room-rate list, so the stay has to be quoted before we can give an all-in total.",
+      "alternate_prices": [
+        "A split stay (one night just outside the park, two nights inside) is also priced on request"
+      ],
+      "price_status": "on_request",
+      "price_locked": false,
+      "do_not_publish": false,
+      "indicative_note": "Price on request until we have your dates, the children's ages, and a camp quote. Kruger park fees are extra for each day in the park, at official amounts, unless you hold a valid Wild Card.",
+      "best_window": "Book early for festive dates. The park can reach its daily day-visitor limit from about 20 December to 4 January.",
+      "audience": "Families",
+      "itinerary": [
+        "Day 1. Enter Phalaborwa Gate when it opens (IDs for everyone). Game-view to a family cottage or four-bed bungalow at a rest camp in the north-central park, stopping at the Masorini ruins (12 km from the gate) and a picnic site. Settle in, swim if the camp pool is open, and braai.",
+        "Day 2. A morning camp game drive only if every child is 6 or older; otherwise a self-drive after camp gates open. Midday rest and pool time. Afternoon self-drive or another game drive if ages allow.",
+        "Day 3. A longer but unhurried park day: picnic, hides or a visitor hall if it is open. Back in camp before closing time. A night drive only if every child is at least 6.",
+        "Day 4. Slow game-view back to Phalaborwa Gate and exit. There is no late admission at this gate."
+      ],
+      "inclusions": [
+        "Planned: three nights in a family cottage or four-bed bungalow at a Kruger rest camp",
+        "A stop at the Masorini ruins and a picnic on the way in",
+        "Self-drive game-viewing, or a morning drive only if every child is 6 or older"
+      ],
+      "exclusions": [
+        "The all-in total is quoted once accommodation is priced",
+        "Kruger park fees, unless you hold a valid Wild Card",
+        "Food, fuel and optional night drives"
+      ],
+      "cta": "Request a quote",
+      "contacts": {
+        "email": "bookings@earthsigntravel.co.za",
+        "website": "https://earthsigntravel.co.za",
+        "tel": "079 199 4049",
+        "whatsapp": "073 740 9310",
+        "handle": "@earthsigntravels"
+      }
+    },
+    {
+      "id": "S04",
+      "slug": "kruger-rest-camp-couple-stay",
+      "title": "Kruger rest-camp stay for two",
+      "category": "family-safari",
+      "destination": "Inside Kruger National Park, entered through Phalaborwa Gate",
+      "nights": 3,
+      "duration_label": "3 nights / 4 days, for two adults",
+      "from_price_per_person": null,
+      "from_price_display": "Price on request",
+      "price_basis": "Rest camps inside the park do not publish a public room-rate list, so the stay has to be quoted before we can give an all-in total.",
+      "alternate_prices": [
+        "A split stay (one night just outside the park, two nights inside) is also priced on request"
+      ],
+      "price_status": "on_request",
+      "price_locked": false,
+      "do_not_publish": false,
+      "indicative_note": "Price on request until we have your dates and a camp quote. Kruger park fees are extra for each day in the park unless you hold a valid Wild Card.",
+      "best_window": "Book early for festive dates.",
+      "audience": "Couples",
+      "itinerary": [
+        "Day 1. Enter at Phalaborwa Gate when it opens. Game-view to a river-view bungalow or cottage for two at a rest camp in the north-central park, with a stop at the Masorini ruins if you arrive with enough daylight. Check in, then a sunset drive from camp.",
+        "Day 2. Early morning guided bush walk (no under-12s) or a morning drive. Midday at the lookout and a late lunch. A pre-booked bush braai, or a bush breakfast the following morning, if available when we book.",
+        "Day 3. A full day in the central Kruger area: the river road, a picnic, and a visitor hall if facilities are open. Return to camp before gates close.",
+        "Day 4. Morning game drive towards Phalaborwa Gate and exit. Allow enough time — this gate does not offer late admission."
+      ],
+      "inclusions": [
+        "Planned: three nights in a river-view bungalow or cottage for two",
+        "A stop at the Masorini ruins on the way in",
+        "A sunset drive from camp",
+        "A morning guided bush walk or morning drive, and a bush braai or bush breakfast if available"
+      ],
+      "exclusions": [
+        "The all-in total is quoted once accommodation is priced",
+        "Kruger park fees, unless you hold a valid Wild Card",
+        "Transfers from Phalaborwa unless we add them"
+      ],
+      "cta": "Request a quote",
+      "contacts": {
+        "email": "bookings@earthsigntravel.co.za",
+        "website": "https://earthsigntravel.co.za",
+        "tel": "079 199 4049",
+        "whatsapp": "073 740 9310",
+        "handle": "@earthsigntravels"
+      }
+    },
+    {
+      "id": "G01",
+      "slug": "conservation-centre-tour",
+      "title": "Wildlife conservation centre day",
+      "category": "group-outing",
+      "destination": "Near Hoedspruit",
+      "nights": 0,
+      "duration_label": "About 2 hours at the centre (half-day once travel is added), from a group of 10",
+      "from_price_per_person": 488,
+      "from_price_display": "From R488 per person, group of 10",
+      "price_basis": "Per person, group of 10 (R4,875 for the group). This is the centre tour only; transport and meals are quoted separately if you need them. 2026 adult rate, valid to 31 December 2026. From 1 January 2027 the same outing is from R550 per person, group of 10.",
+      "alternate_prices": [
+        "Group of 20: from R463 per person (2026)",
+        "From 1 January 2027: from R550 per person, group of 10"
+      ],
+      "price_status": "rate_confirmed_availability_unconfirmed",
+      "price_locked": false,
+      "do_not_publish": false,
+      "indicative_note": "Supplier rate confirmed. Confirm a named date before invoicing. The centre is closed on Christmas Day, 25 December.",
+      "best_window": "Open through the festive season except 25 December. Tours at 09:00, 11:00, 13:00 or 15:00; arrive 15 minutes early.",
+      "audience": "Groups of 10 or more; staff outings, friends, clubs",
+      "itinerary": [
+        "Arrive 15 minutes early at a wildlife conservation centre near Hoedspruit.",
+        "Join a 2-hour standard drive tour (09:00, 11:00, 13:00 or 15:00).",
+        "Optional set lunch at the deli can be added (book at least three days ahead).",
+        "Return under your own arrangements, or ask us to quote transport from Phalaborwa."
+      ],
+      "inclusions": [
+        "The 2-hour guided centre tour as published"
+      ],
+      "exclusions": [
+        "Transport from Phalaborwa",
+        "Meals",
+        "Optional specialist tours unless chosen"
+      ],
+      "cta": "Request a quote",
+      "contacts": {
+        "email": "bookings@earthsigntravel.co.za",
+        "website": "https://earthsigntravel.co.za",
+        "tel": "079 199 4049",
+        "whatsapp": "073 740 9310",
+        "handle": "@earthsigntravels"
+      }
+    },
+    {
+      "id": "G02",
+      "slug": "blyde-dam-boat-cruise",
+      "title": "Blyde Dam boat cruise",
+      "category": "group-outing",
+      "destination": "Blyde River Canyon, Mpumalanga",
+      "nights": 0,
+      "duration_label": "90-minute cruise, from a group of 10",
+      "from_price_per_person": 631,
+      "from_price_display": "From R631 per person, group of 10",
+      "price_basis": "Per person, group of 10 (R6,313 for the group). Reserve entry is payable at the gate and is not included (SA adults R50, SA children 12 and under R33, at cost).",
+      "alternate_prices": [
+        "Group of 20: from R606 per person"
+      ],
+      "price_status": "rate_confirmed_availability_unconfirmed",
+      "price_locked": false,
+      "do_not_publish": false,
+      "indicative_note": "Supplier rate confirmed (valid 1 November 2026-31 October 2027). Confirm a named departure. Cruises may be affected by weather or water levels.",
+      "best_window": "Year-round, weather permitting. Arrive at least 40 minutes before departure.",
+      "audience": "Groups of 10 or more; staff outings, friends, clubs",
+      "itinerary": [
+        "Arrive at least 40 minutes before departure.",
+        "Join a 90-minute guided interpretation cruise on Blyde Dam, to the Kadishi Tufa waterfall and views of the Three Rondavels.",
+        "Watch for hippo, crocodile and bird sightings along the way."
+      ],
+      "inclusions": [
+        "Guided 90-minute boat cruise"
+      ],
+      "exclusions": [
+        "Reserve entry, payable in cash at the gate",
+        "Transport from Phalaborwa",
+        "Meals and drinks"
+      ],
+      "cta": "Request a quote",
+      "contacts": {
+        "email": "bookings@earthsigntravel.co.za",
+        "website": "https://earthsigntravel.co.za",
+        "tel": "079 199 4049",
+        "whatsapp": "073 740 9310",
+        "handle": "@earthsigntravels"
+      }
+    },
+    {
+      "id": "G03",
+      "slug": "lowveld-adventure-day",
+      "title": "Lowveld adventure day",
+      "category": "group-outing",
+      "destination": "Tzaneen / Letsitele area, Lowveld",
+      "nights": 0,
+      "duration_label": "Day visit (operator hours 10:00-19:00), from a group of 10",
+      "from_price_per_person": 950,
+      "from_price_display": "From R950 per person, group of 10",
+      "price_basis": "Per person, group of 10 (R9,500 for the group). Transport is quoted separately.",
+      "alternate_prices": [
+        "Group of 20: from R925 per person"
+      ],
+      "price_status": "unconfirmed",
+      "price_locked": false,
+      "do_not_publish": false,
+      "indicative_note": "Indicative, subject to the activity park confirming the date. Confirm December-January operating days before advertising a named date.",
+      "best_window": "Daily 10:00-19:00 on the rate card, subject to confirmation.",
+      "audience": "Groups of 10 or more; staff outings, friends, clubs",
+      "itinerary": [
+        "Arrive for a day visit. Entrance includes use of the pool, braai stands, seating and music.",
+        "A quad-bike session of about 30-40 minutes.",
+        "A zip-line run.",
+        "One paintball game."
+      ],
+      "inclusions": [
+        "Entrance as above",
+        "One quad session, one zip-line run, and one paintball game"
+      ],
+      "exclusions": [
+        "Transport from Phalaborwa or Tzaneen",
+        "Meals and drinks (braai stands are available; catering is not included)",
+        "Go-karting, roller skating, mini golf and extra activity rounds unless added"
+      ],
+      "cta": "Request a quote",
+      "contacts": {
+        "email": "bookings@earthsigntravel.co.za",
+        "website": "https://earthsigntravel.co.za",
+        "tel": "079 199 4049",
+        "whatsapp": "073 740 9310",
+        "handle": "@earthsigntravels"
+      }
+    },
+    {
+      "id": "G04",
+      "slug": "two-night-adventure-camp",
+      "title": "Two-night adventure camp",
+      "category": "group-outing",
+      "destination": "Tzaneen / Letsitele area, Lowveld",
+      "nights": 2,
+      "duration_label": "2 nights, from a group of 10",
+      "from_price_per_person": 1938,
+      "from_price_display": "From R1,938 per person, group of 10",
+      "price_basis": "Per person, group of 10 (R19,381 for the group). Camping is by booking only.",
+      "alternate_prices": [
+        "Group of 16: from R1,821 per person",
+        "Group of 20: from R1,672 per person"
+      ],
+      "price_status": "unconfirmed",
+      "price_locked": false,
+      "do_not_publish": false,
+      "indicative_note": "Indicative, subject to the activity park confirming festive or chosen dates. Camping is by booking only.",
+      "best_window": "Confirm December 2026-January 2027 dates before advertising.",
+      "audience": "Groups of 10 or more; staff outings, friends, clubs",
+      "itinerary": [
+        "Arrive and set up a two-night camp (camping equipment is included as packaged).",
+        "Over the stay: a quad-bike session, a zip-line run, paintball with 80 balls, and a 10-minute go-kart heat.",
+        "Operator day hours are 10:00-19:00; overnight camping is by booking only.",
+        "Depart after the second night."
+      ],
+      "inclusions": [
+        "Camping equipment",
+        "Quad bike, zip line, paintball (80 balls) and a 10-minute go-kart heat"
+      ],
+      "exclusions": [
+        "Catering (see the catered camp package)",
+        "Transport",
+        "Drinks and extra activity rounds"
+      ],
+      "cta": "Request a quote",
+      "contacts": {
+        "email": "bookings@earthsigntravel.co.za",
+        "website": "https://earthsigntravel.co.za",
+        "tel": "079 199 4049",
+        "whatsapp": "073 740 9310",
+        "handle": "@earthsigntravels"
+      }
+    },
+    {
+      "id": "G05",
+      "slug": "two-night-adventure-camp-catered",
+      "title": "Two-night adventure camp with catering",
+      "category": "group-outing",
+      "destination": "Tzaneen / Letsitele area, Lowveld",
+      "nights": 2,
+      "duration_label": "2 nights, from a group of 10, with catering",
+      "from_price_per_person": 2876,
+      "from_price_display": "From R2,876 per person, group of 10",
+      "price_basis": "Per person, group of 10 (R28,756 for the group). The rate card does not itemise which meals or menu are included; we will confirm the catering specification when we quote.",
+      "alternate_prices": [
+        "Group of 16: from R2,758 per person",
+        "Group of 20: from R2,609 per person"
+      ],
+      "price_status": "unconfirmed",
+      "price_locked": false,
+      "do_not_publish": false,
+      "indicative_note": "Indicative, subject to confirming festive or chosen dates and the catering specification.",
+      "best_window": "Confirm December 2026-January 2027 dates before advertising.",
+      "audience": "Groups of 10 or more; staff outings, friends, clubs",
+      "itinerary": [
+        "The same two-night camp and activity package as the uncatered camp, with meals added as packaged by the operator.",
+        "Activities: quad bike, zip line, paintball (80 balls) and a 10-minute go-kart heat."
+      ],
+      "inclusions": [
+        "Camping equipment",
+        "Quad bike, zip line, paintball (80 balls), a 10-minute go-kart heat, and catering as packaged"
+      ],
+      "exclusions": [
+        "Transport",
+        "Any drinks or meals not covered by the catering specification",
+        "Extra activities unless added"
+      ],
+      "cta": "Request a quote",
+      "contacts": {
+        "email": "bookings@earthsigntravel.co.za",
+        "website": "https://earthsigntravel.co.za",
+        "tel": "079 199 4049",
+        "whatsapp": "073 740 9310",
+        "handle": "@earthsigntravels"
+      }
+    },
+    {
+      "id": "G06",
+      "slug": "big-swing-gorge-lift",
+      "title": "Big Swing and Gorge Lift day",
+      "category": "group-outing",
+      "destination": "Graskop, Mpumalanga Panorama",
+      "nights": 0,
+      "duration_label": "Activity day at Graskop, from a group of 10",
+      "from_price_per_person": 1138,
+      "from_price_display": "From R1,138 per person, group of 10",
+      "price_basis": "Per person, group of 10 (R11,375 for the group), from 1 December 2026. Big Swing: 12 years and up, max weight 135 kg. Transport and meals are not included.",
+      "alternate_prices": [
+        "Group of 20: from R1,113 per person",
+        "Milder option, Lift and Forest only, no swing: from R419 per person, group of 10"
+      ],
+      "price_status": "rate_confirmed_availability_unconfirmed",
+      "price_locked": false,
+      "do_not_publish": false,
+      "indicative_note": "Supplier rack rates confirmed from 1 December 2026 to 30 November 2027. Confirm timed slots for your group. Transport is quoted separately.",
+      "best_window": "Published as open 365 days a year, including Christmas Day and New Year's Day, 08:30-17:00, subject to confirmation of your slot.",
+      "audience": "Groups of 10 or more; staff outings, friends, clubs",
+      "itinerary": [
+        "Arrive at the gorge site in Graskop (own transport, or ask us to quote a transfer).",
+        "Site entrance, then the Big Swing (about 30 minutes). The swing ends in the forest and includes the Lift and Forest experience.",
+        "Optional zipline or cliff walk can be added. Cafes on site are on your own account."
+      ],
+      "inclusions": [
+        "Site entrance and the Big Swing, which includes the Lift and Forest experience"
+      ],
+      "exclusions": [
+        "Transport from Phalaborwa or Hazyview",
+        "Meals",
+        "Video add-on and zipline unless added"
+      ],
+      "cta": "Request a quote",
+      "contacts": {
+        "email": "bookings@earthsigntravel.co.za",
+        "website": "https://earthsigntravel.co.za",
+        "tel": "079 199 4049",
+        "whatsapp": "073 740 9310",
+        "handle": "@earthsigntravels"
+      }
+    },
+    {
+      "id": "G07",
+      "slug": "panorama-morning-from-hazyview",
+      "title": "Panorama morning tour from Hazyview",
+      "category": "group-outing",
+      "destination": "Panorama Route, departing Hazyview",
+      "nights": 0,
+      "duration_label": "Morning tour (about 08:00-12:30), from a group of 10",
+      "from_price_per_person": 2169,
+      "from_price_display": "From R2,169 per person, group of 10",
+      "price_basis": "Per person, group of 10 (R21,688 for the group). Hazyview departure, not a Phalaborwa pickup.",
+      "alternate_prices": [
+        "Group of 20: from R2,144 per person"
+      ],
+      "price_status": "rate_confirmed_availability_unconfirmed",
+      "price_locked": false,
+      "do_not_publish": false,
+      "indicative_note": "Supplier rate confirmed in writing. Written availability for a named December/January departure is not yet locked, so treat the price as indicative until a date is confirmed.",
+      "best_window": "Year-round; confirm festive traffic and your departure date.",
+      "audience": "Groups of 10 or more; staff outings, friends, clubs",
+      "itinerary": [
+        "Meet in Hazyview in the morning (about 08:00).",
+        "A highlights tour of the Panorama Route — canyon views, God's Window and the waterfalls — returning around 12:30."
+      ],
+      "inclusions": [
+        "Morning Panorama highlights tour from Hazyview, as packaged"
+      ],
+      "exclusions": [
+        "Lunch",
+        "Pickup from Phalaborwa (this is a Hazyview departure)",
+        "Items not listed by the operator"
+      ],
+      "cta": "Request a quote",
+      "contacts": {
+        "email": "bookings@earthsigntravel.co.za",
+        "website": "https://earthsigntravel.co.za",
+        "tel": "079 199 4049",
+        "whatsapp": "073 740 9310",
+        "handle": "@earthsigntravels"
+      }
+    },
+    {
+      "id": "G08",
+      "slug": "panorama-full-day-from-hazyview",
+      "title": "Panorama full-day tour from Hazyview",
+      "category": "group-outing",
+      "destination": "Panorama Route, departing Hazyview",
+      "nights": 0,
+      "duration_label": "Full day (about 09:00-16:30), from a group of 10",
+      "from_price_per_person": 3113,
+      "from_price_display": "From R3,113 per person, group of 10",
+      "price_basis": "Per person, group of 10 (R31,125 for the group). Hazyview departure, not a Phalaborwa pickup.",
+      "alternate_prices": [
+        "Group of 20: from R3,088 per person"
+      ],
+      "price_status": "rate_confirmed_availability_unconfirmed",
+      "price_locked": false,
+      "do_not_publish": false,
+      "indicative_note": "Supplier rate confirmed in writing. Written availability for a named December/January departure is not yet locked.",
+      "best_window": "Year-round; confirm festive traffic and your departure date.",
+      "audience": "Groups of 10 or more; staff outings, friends, clubs",
+      "itinerary": [
+        "Meet in Hazyview at about 09:00.",
+        "A full-day Panorama Route tour: God's Window, the canyon and the waterfalls, returning around 16:30."
+      ],
+      "inclusions": [
+        "Full-day Panorama tour from Hazyview, as packaged"
+      ],
+      "exclusions": [
+        "Lunch unless later confirmed as included",
+        "Pickup from Phalaborwa"
+      ],
+      "cta": "Request a quote",
+      "contacts": {
+        "email": "bookings@earthsigntravel.co.za",
+        "website": "https://earthsigntravel.co.za",
+        "tel": "079 199 4049",
+        "whatsapp": "073 740 9310",
+        "handle": "@earthsigntravels"
+      }
+    },
+    {
+      "id": "G09",
+      "slug": "durban-marine-park-day",
+      "title": "Durban marine park day",
+      "category": "group-outing",
+      "destination": "Durban, KwaZulu-Natal",
+      "nights": 0,
+      "duration_label": "Full day, park tickets only, from a group of 10",
+      "from_price_per_person": 549,
+      "from_price_display": "From R549 per person, group of 10",
+      "price_basis": "Per person, group of 10 (R5,488 for the group). Official park tickets only — transport, meals and flights are not included.",
+      "alternate_prices": [
+        "Group of 20: from R524 per person"
+      ],
+      "price_status": "rate_confirmed_availability_unconfirmed",
+      "price_locked": false,
+      "do_not_publish": false,
+      "indicative_note": "Supplier rate card confirmed. Confirm December-January hours when booking. In off-peak periods the water park may close on Mondays and Tuesdays.",
+      "best_window": "Peak season includes public holidays and KZN school holidays, with Monday-to-Sunday opening. Confirm hours for your date.",
+      "audience": "Groups of 10 or more; staff outings, friends, clubs",
+      "itinerary": [
+        "A full day at a Durban marine park, with a combo ticket covering the aquarium and the water park.",
+        "Aquarium hours are typically 09:00-17:00. Water-park hours depend on peak or off-peak dates."
+      ],
+      "inclusions": [
+        "The official combo entry ticket"
+      ],
+      "exclusions": [
+        "Transport, meals and flights",
+        "Food hampers, braais and cooler boxes are not allowed",
+        "Optional paid encounters unless added"
+      ],
+      "cta": "Request a quote",
+      "contacts": {
+        "email": "bookings@earthsigntravel.co.za",
+        "website": "https://earthsigntravel.co.za",
+        "tel": "079 199 4049",
+        "whatsapp": "073 740 9310",
+        "handle": "@earthsigntravels"
+      }
+    },
+    {
+      "id": "G10",
+      "slug": "sunrise-balloon-flight",
+      "title": "Sunrise hot-air balloon flight",
+      "category": "group-outing",
+      "destination": "Lowveld, about 15 km west of Hoedspruit",
+      "nights": 0,
+      "duration_label": "Sunrise flight (about 1 hour in the air), from a group of 10",
+      "from_price_per_person": 7425,
+      "from_price_display": "From R7,425 per person, group of 10",
+      "price_basis": "Per person, group of 10 (R74,250 for the group). Transfers and breakfast are not included. Minimum age 7; minimum height about 1.2 m. Passengers must be able to stand unassisted for an hour. Pregnant passengers may not fly.",
+      "alternate_prices": [
+        "Group of 20: from R7,400 per person",
+        "Optional buffet breakfast can be added on request"
+      ],
+      "price_status": "rate_confirmed_availability_unconfirmed",
+      "price_locked": false,
+      "do_not_publish": false,
+      "indicative_note": "Supplier rate confirmed (valid 1 November 2026-31 October 2027). Do not advertise this outing from 22 December 2026 to 4 January 2027 — flights are confirmed closed then. Flights are weather-dependent.",
+      "best_window": "Not available 22 December 2026 to 4 January 2027. Meet about 45-50 minutes before sunrise.",
+      "audience": "Groups of 10 or more; staff outings, friends, clubs",
+      "itinerary": [
+        "Meet about 45-50 minutes before sunrise at the launch site, about 15 km west of Hoedspruit.",
+        "Tea or coffee during inflation, then about one hour in the air over farmland and riverine forest.",
+        "Sparkling wine and a flight certificate after landing."
+      ],
+      "inclusions": [
+        "The flight",
+        "Pre-flight tea or coffee",
+        "Post-flight sparkling wine and a flight certificate"
+      ],
+      "exclusions": [
+        "Transfers (quoted separately)",
+        "Breakfast and any other meals, unless added"
+      ],
+      "cta": "Request a quote",
+      "contacts": {
+        "email": "bookings@earthsigntravel.co.za",
+        "website": "https://earthsigntravel.co.za",
+        "tel": "079 199 4049",
+        "whatsapp": "073 740 9310",
+        "handle": "@earthsigntravels"
+      }
+    },
+    {
+      "id": "G11",
+      "slug": "kruger-full-day-game-drive",
+      "title": "Kruger full-day game drive",
+      "category": "group-outing",
+      "destination": "Kruger National Park, departing Phalaborwa",
+      "nights": 0,
+      "duration_label": "Full day (about 10 hours), from a group of 10",
+      "from_price_per_person": 2675,
+      "from_price_display": "From R2,675 per person, group of 10",
+      "price_basis": "Per person, group of 10, for South African adults (R26,750 for the group). The packaged tour price states that conservation fees are included. Children aged 2-11 are charged at half the adult rate, requoted for the actual party.",
+      "alternate_prices": [
+        "Group of 20: from R2,650 per person"
+      ],
+      "price_status": "unconfirmed",
+      "price_locked": false,
+      "do_not_publish": true,
+      "indicative_note": "Do not publish this price until the operator has confirmed both the rate and availability for a named departure in writing. It is on the internal group-outings menu, but it was deliberately left off this week's festive promotion list for that reason.",
+      "best_window": "Pickup around 05:00 (October-March) or 05:30 (April-September). Festive dates need written confirmation. Avoid relying on 20 December-4 January until a supplier confirms.",
+      "audience": "Groups of 10 or more; staff outings, friends, clubs",
+      "itinerary": [
+        "Early pickup in Phalaborwa town or at Phalaborwa Gate.",
+        "A full-day (about 10 hours) open-vehicle game drive in Kruger, with breakfast and a light lunch in the park.",
+        "Return drop-off in Phalaborwa."
+      ],
+      "inclusions": [
+        "Open-vehicle game drive",
+        "Breakfast and a light lunch in the park",
+        "Pickup and drop-off in Phalaborwa",
+        "Conservation fees, as stated on the packaged tour"
+      ],
+      "exclusions": [
+        "Drinks or items not listed",
+        "Gratuities",
+        "Pickups outside Phalaborwa (extra fee)"
+      ],
+      "cta": "Request a quote",
+      "contacts": {
+        "email": "bookings@earthsigntravel.co.za",
+        "website": "https://earthsigntravel.co.za",
+        "tel": "079 199 4049",
+        "whatsapp": "073 740 9310",
+        "handle": "@earthsigntravels"
+      }
+    },
+    {
+      "id": "G12",
+      "slug": "olifants-river-sundowner-cruise",
+      "title": "Olifants River sundowner cruise",
+      "category": "group-outing",
+      "destination": "Olifants River, Phalaborwa area",
+      "nights": 0,
+      "duration_label": "2-3 hour boat safari, from a group of 10",
+      "from_price_per_person": 675,
+      "from_price_display": "From R675 per person, group of 10",
+      "price_basis": "Per person, group of 10 (R6,750 for the group), for the daily / sunset safari. Transport is not included.",
+      "alternate_prices": [
+        "Group of 20: from R650 per person",
+        "With breakfast: from R950 per person, group of 10",
+        "With a braai lunch: from R1,675 per person, group of 10"
+      ],
+      "price_status": "unconfirmed",
+      "price_locked": false,
+      "do_not_publish": false,
+      "indicative_note": "Indicative. Confirm that the published rates still apply for the travel date, and confirm a departure. A child rate was not published.",
+      "best_window": "Sunset departure at 15:00 (also 08:00 and 11:00). Arrive 15-30 minutes early.",
+      "audience": "Groups of 10 or more; staff outings, friends, clubs",
+      "itinerary": [
+        "Arrive 15-30 minutes before departure.",
+        "A 2-3 hour boat safari on the Olifants River, with wildlife viewing from the water. The sunset departure is at 15:00."
+      ],
+      "inclusions": [
+        "The boat safari as packaged"
+      ],
+      "exclusions": [
+        "Transport from Phalaborwa",
+        "Snack platters unless pre-booked",
+        "Drinks not included in the chosen option"
+      ],
+      "cta": "Request a quote",
+      "contacts": {
+        "email": "bookings@earthsigntravel.co.za",
+        "website": "https://earthsigntravel.co.za",
+        "tel": "079 199 4049",
+        "whatsapp": "073 740 9310",
+        "handle": "@earthsigntravels"
+      }
+    },
+    {
+      "id": "G13",
+      "slug": "panorama-day-from-phalaborwa",
+      "title": "Panorama Route day from Phalaborwa",
+      "category": "group-outing",
+      "destination": "Panorama Route, departing Phalaborwa",
+      "nights": 0,
+      "duration_label": "Full day (about 10 hours), from a group of 10",
+      "from_price_per_person": 3794,
+      "from_price_display": "From R3,794 per person, group of 10",
+      "price_basis": "Per person, group of 10, for South African guests (R37,938 for the group). This is the Phalaborwa-departure product, not the Hazyview tours.",
+      "alternate_prices": [
+        "Group of 20: from R3,769 per person"
+      ],
+      "price_status": "unconfirmed",
+      "price_locked": false,
+      "do_not_publish": true,
+      "indicative_note": "Do not publish this price until the operator has confirmed both the rate and availability for a named departure in writing. It was left off this week's festive promotion list for that reason. Prefer the Hazyview Panorama tours for public content until this is locked.",
+      "best_window": "Pickup 07:15 from Phalaborwa. Confirm festive availability.",
+      "audience": "Groups of 10 or more; staff outings, friends, clubs",
+      "itinerary": [
+        "Pickup at 07:15 from Phalaborwa.",
+        "A full day (about 10 hours) to the Three Rondavels, Bourke's Luck Potholes, Lisbon Falls, God's Window and The Pinnacle.",
+        "Return to Phalaborwa."
+      ],
+      "inclusions": [
+        "Entrance fees at the listed viewpoints",
+        "Snack, one juice and distilled water",
+        "Pickup and drop-off as published"
+      ],
+      "exclusions": [
+        "Meals and any other drinks (own account)",
+        "Gratuities"
+      ],
+      "cta": "Request a quote",
+      "contacts": {
+        "email": "bookings@earthsigntravel.co.za",
+        "website": "https://earthsigntravel.co.za",
+        "tel": "079 199 4049",
+        "whatsapp": "073 740 9310",
+        "handle": "@earthsigntravels"
+      }
+    },
+    {
+      "id": "G14",
+      "slug": "wildlife-rehabilitation-day",
+      "title": "Wildlife rehabilitation day from Phalaborwa",
+      "category": "group-outing",
+      "destination": "Greater Hoedspruit area, departing Phalaborwa",
+      "nights": 0,
+      "duration_label": "About 8 hours, from a group of 10",
+      "from_price_per_person": 3238,
+      "from_price_display": "From R3,238 per person, group of 10",
+      "price_basis": "Per person, group of 10 (R32,375 for the group). This is a packaged day from Phalaborwa (centre tour, lunch and a reptile-centre visit), not the shorter centre-only tour.",
+      "alternate_prices": [
+        "Group of 20: from R3,213 per person"
+      ],
+      "price_status": "unconfirmed",
+      "price_locked": false,
+      "do_not_publish": false,
+      "indicative_note": "Indicative. The packaged-day rate has not been reconfirmed in writing for a named departure. Sunday tours at the rehabilitation centre are open only during Limpopo school holidays and long weekends, and must be confirmed.",
+      "best_window": "Monday-Saturday centre tours at 09:30 and 15:00. Confirm Sunday and festive times.",
+      "audience": "Groups of 10 or more; staff outings, friends, clubs",
+      "itinerary": [
+        "Pickup at 07:15 from a Phalaborwa guest house.",
+        "09:00 rehabilitation-centre tour.",
+        "11:45 lunch.",
+        "13:00 reptile-centre visit, then return to Phalaborwa. About 8 hours in total."
+      ],
+      "inclusions": [
+        "Pickup and return to a Phalaborwa guest house",
+        "Published entry fees",
+        "Lunch and distilled water",
+        "Air-conditioned vehicle and a tour guide"
+      ],
+      "exclusions": [
+        "Items not listed",
+        "Gratuities and extra drinks"
+      ],
+      "cta": "Request a quote",
+      "contacts": {
+        "email": "bookings@earthsigntravel.co.za",
+        "website": "https://earthsigntravel.co.za",
+        "tel": "079 199 4049",
+        "whatsapp": "073 740 9310",
+        "handle": "@earthsigntravels"
+      }
+    },
+    {
+      "id": "G15",
+      "slug": "elephant-morning-experience",
+      "title": "Elephant morning experience",
+      "category": "group-outing",
+      "destination": "Private reserve near Hoedspruit",
+      "nights": 0,
+      "duration_label": "90-minute morning, from a group of 10",
+      "from_price_per_person": 1925,
+      "from_price_display": "From R1,925 per person, group of 10",
+      "price_basis": "Per person, group of 10, at the low-season figure (R19,250 for the group), valid until 14 December 2026 and again from 16 January 2027 at the then-current rate. High season (15 December 2026 to 15 January 2027) is from R2,775 per person, group of 10. Not suitable for children under 6. Transfers are not included.",
+      "alternate_prices": [
+        "High season 15 Dec 2026-15 Jan 2027: from R2,775 per person, group of 10"
+      ],
+      "price_status": "unconfirmed",
+      "price_locked": false,
+      "do_not_publish": false,
+      "indicative_note": "Indicative, subject to confirming a morning and transfers from Phalaborwa or Hoedspruit.",
+      "best_window": "Use the higher figure for 15 December 2026 to 15 January 2027.",
+      "audience": "Groups of 10 or more; staff outings, friends, clubs",
+      "itinerary": [
+        "Arrive for coffee, tea and biscuits.",
+        "A 90-minute morning with two or three herd elephants and their carers, behind a low partition, with snacks for the elephants and photos as guided."
+      ],
+      "inclusions": [
+        "The 90-minute experience",
+        "Coffee, tea and biscuits",
+        "In high season, a complimentary elephant adoption package as published"
+      ],
+      "exclusions": [
+        "Transfers to the reserve gate or homestead",
+        "Gift shop purchases"
+      ],
+      "cta": "Request a quote",
+      "contacts": {
+        "email": "bookings@earthsigntravel.co.za",
+        "website": "https://earthsigntravel.co.za",
+        "tel": "079 199 4049",
+        "whatsapp": "073 740 9310",
+        "handle": "@earthsigntravels"
+      }
+    },
+    {
+      "id": "G16",
+      "slug": "lowveld-team-building-day",
+      "title": "Lowveld team-building day",
+      "category": "group-outing",
+      "destination": "White River, Mpumalanga Lowveld",
+      "nights": 0,
+      "duration_label": "Full activity day with a braai meal, from a group of 10",
+      "from_price_per_person": 1644,
+      "from_price_display": "From R1,644 per person, group of 10",
+      "price_basis": "Per person, group of 10 (R16,438 for the group). This is a White River day, not a Phalaborwa-gate product. Transport from Phalaborwa needs a quote.",
+      "alternate_prices": [
+        "Group of 20: from R1,619 per person"
+      ],
+      "price_status": "unconfirmed",
+      "price_locked": false,
+      "do_not_publish": false,
+      "indicative_note": "Website estimate only. A confirmation email to the venue bounced, so this price must not be treated as locked. Confirm December operating days and the combo inclusions before quoting a client.",
+      "best_window": "Confirm December operating days. Kayaking on this combo starts no later than 12:00.",
+      "audience": "Groups of 10 or more; staff outings, friends, clubs",
+      "itinerary": [
+        "A full adventure combo: kayaking, a 1-hour quad trail, paintball (100 balls) or archery (10 arrows).",
+        "A 3-meat braai with salads, rolls, pap, sauce and dessert."
+      ],
+      "inclusions": [
+        "Activities and the meal as listed for the chosen combo"
+      ],
+      "exclusions": [
+        "Transport from Phalaborwa",
+        "Drinks not specified as included (confirm)",
+        "Items not listed"
+      ],
+      "cta": "Request a quote",
+      "contacts": {
+        "email": "bookings@earthsigntravel.co.za",
+        "website": "https://earthsigntravel.co.za",
+        "tel": "079 199 4049",
+        "whatsapp": "073 740 9310",
+        "handle": "@earthsigntravels"
+      }
+    },
+    {
+      "id": "G17",
+      "slug": "cape-town-icons-day",
+      "title": "Cape Town icons day",
+      "category": "group-outing",
+      "destination": "Cape Town",
+      "nights": 0,
+      "duration_label": "About 8-9 hours, from a group of 10, for guests already in Cape Town",
+      "from_price_per_person": 4031,
+      "from_price_display": "From R4,031 per person, group of 10",
+      "price_basis": "Per person, group of 10 (R40,313 for the group). Flights and intercity travel are extra. This is not a Lowveld day trip.",
+      "alternate_prices": [
+        "Group of 20: from R4,006 per person"
+      ],
+      "price_status": "unconfirmed",
+      "price_locked": false,
+      "do_not_publish": false,
+      "indicative_note": "Indicative, subject to confirming the operator, the ferry and the cableway for your date. From 1 December 2026, outside operators have been asked not to bring walking tours into Bo-Kaap, so this itinerary uses general city highlights and does not include a Bo-Kaap walking-tour stop unless a local guide can be arranged.",
+      "best_window": "Robben Island ferries and the cableway are weather- and operations-dependent and often busy in December.",
+      "audience": "Groups of 10 or more; staff outings, friends, clubs",
+      "itinerary": [
+        "Hotel pickup in Cape Town.",
+        "Robben Island ferry and the official island and prison tour (about 3.5 hours including the crossing).",
+        "City highlights such as Greenmarket Square and the Castle of Good Hope (shaped around the ferry timetable).",
+        "Table Mountain Aerial Cableway, weather permitting, then return to the hotel. About 8-9 hours."
+      ],
+      "inclusions": [
+        "Door-to-door collection and drop-off in Cape Town",
+        "Private vehicle and guide for the road portion",
+        "Robben Island ferry, entrance and official guided tour",
+        "Castle entrance",
+        "Table Mountain cableway ticket"
+      ],
+      "exclusions": [
+        "Lunch and refreshments",
+        "Gratuities and personal purchases",
+        "Flights to Cape Town"
+      ],
+      "cta": "Request a quote",
+      "contacts": {
+        "email": "bookings@earthsigntravel.co.za",
+        "website": "https://earthsigntravel.co.za",
+        "tel": "079 199 4049",
+        "whatsapp": "073 740 9310",
+        "handle": "@earthsigntravels"
+      }
+    },
+    {
+      "id": "G18",
+      "slug": "youth-adventure-day",
+      "title": "Youth adventure day",
+      "category": "group-outing",
+      "destination": "Tzaneen / Letsitele area, Lowveld",
+      "nights": 0,
+      "duration_label": "Day visit (10:00-19:00), from a group of 10",
+      "from_price_per_person": 663,
+      "from_price_display": "From R663 per person, group of 10",
+      "price_basis": "Per person for guests aged 10 and older, group of 10 (R6,625 for the group). Under-10s are from R588 per person, group of 10. Built as a milder activity day without quad biking or paintball.",
+      "alternate_prices": [
+        "Under-10s: from R588 per person, group of 10",
+        "Group of 20 (ages 10+): from R638 per person"
+      ],
+      "price_status": "unconfirmed",
+      "price_locked": false,
+      "do_not_publish": false,
+      "indicative_note": "Indicative, subject to confirming activity age limits and the date. Confirm December-January school-holiday operating.",
+      "best_window": "Open 10:00-19:00 daily on the rate card, subject to confirmation.",
+      "audience": "Groups of 10 or more; staff outings, friends, clubs",
+      "itinerary": [
+        "A day visit during 10:00-19:00 hours.",
+        "Entrance includes the pool, braai stands, seating and music, plus a zip-line run, mini golf, and a two-hour roller-skating session."
+      ],
+      "inclusions": [
+        "Entrance, zip line, mini golf and roller skating (2 hours)"
+      ],
+      "exclusions": [
+        "Transport and meals",
+        "Quad biking, paintball and go-karting unless added later (confirm ages first)"
+      ],
+      "cta": "Request a quote",
+      "contacts": {
+        "email": "bookings@earthsigntravel.co.za",
+        "website": "https://earthsigntravel.co.za",
+        "tel": "079 199 4049",
+        "whatsapp": "073 740 9310",
+        "handle": "@earthsigntravels"
+      }
+    },
+    {
+      "id": "E01",
+      "slug": "school-conservation-centre-walking",
+      "title": "School conservation-centre walking tour",
+      "category": "school-trip",
+      "destination": "Near Hoedspruit",
+      "nights": 0,
+      "duration_label": "1-hour walking tour, from a group of 10",
+      "from_price_per_person": 213,
+      "from_price_display": "From R213 per learner, group of 10",
+      "price_basis": "Per learner, group of 10 (R2,125 for the group), using 2027 school rates (1 January-31 December 2027). Group of 20: from R188 per learner. This replaces the 2026 year-end figure of R200 per learner, which must not be quoted for February 2027.",
+      "alternate_prices": [
+        "Group of 20: from R188 per learner",
+        "2026 year-end only (to 31 Dec 2026): from R200 per learner, group of 10"
+      ],
+      "price_status": "rate_confirmed_availability_unconfirmed",
+      "price_locked": false,
+      "do_not_publish": false,
+      "indicative_note": "2027 school rate confirmed. Book at least 24 hours ahead. Deli meals and transport from Phalaborwa are extra.",
+      "best_window": "February 2027 (Term 1). Transport, meals and park conservation fees are quoted separately.",
+      "audience": "School and college groups, from a group of 10",
+      "itinerary": [
+        "A one-hour guided walking tour at a wildlife conservation centre near Hoedspruit. Suited to Life Sciences and conservation outings."
+      ],
+      "inclusions": [
+        "The 1-hour school walking tour"
+      ],
+      "exclusions": [
+        "Transport from Phalaborwa",
+        "Meals"
+      ],
+      "cta": "Request a quote",
+      "contacts": {
+        "email": "bookings@earthsigntravel.co.za",
+        "website": "https://earthsigntravel.co.za",
+        "tel": "079 199 4049",
+        "whatsapp": "073 740 9310",
+        "handle": "@earthsigntravels"
+      }
+    },
+    {
+      "id": "E02",
+      "slug": "school-conservation-centre-driving",
+      "title": "School conservation-centre driving tour",
+      "category": "school-trip",
+      "destination": "Near Hoedspruit",
+      "nights": 0,
+      "duration_label": "1-hour driving tour, from a group of 10",
+      "from_price_per_person": 363,
+      "from_price_display": "From R363 per learner, group of 10",
+      "price_basis": "Per learner, group of 10 (R3,625 for the group), using 2027 school rates. Group of 20: from R338 per learner. This replaces the 2026 year-end figure of R300 per learner, which must not be quoted for February 2027.",
+      "alternate_prices": [
+        "Group of 20: from R338 per learner",
+        "2026 year-end only (to 31 Dec 2026): from R300 per learner, group of 10"
+      ],
+      "price_status": "rate_confirmed_availability_unconfirmed",
+      "price_locked": false,
+      "do_not_publish": false,
+      "indicative_note": "2027 school rate confirmed. Book at least 24 hours ahead.",
+      "best_window": "February 2027 (Term 1). Transport, meals and park conservation fees are quoted separately.",
+      "audience": "School and college groups, from a group of 10",
+      "itinerary": [
+        "A one-hour guided driving tour at a wildlife conservation centre near Hoedspruit."
+      ],
+      "inclusions": [
+        "The 1-hour school driving tour"
+      ],
+      "exclusions": [
+        "Transport from Phalaborwa",
+        "Meals"
+      ],
+      "cta": "Request a quote",
+      "contacts": {
+        "email": "bookings@earthsigntravel.co.za",
+        "website": "https://earthsigntravel.co.za",
+        "tel": "079 199 4049",
+        "whatsapp": "073 740 9310",
+        "handle": "@earthsigntravels"
+      }
+    },
+    {
+      "id": "E03",
+      "slug": "school-blyde-dam-cruise",
+      "title": "School Blyde Dam boat cruise",
+      "category": "school-trip",
+      "destination": "Blyde River Canyon, Mpumalanga",
+      "nights": 0,
+      "duration_label": "90-minute cruise, from a group of 10",
+      "from_price_per_person": 275,
+      "from_price_display": "From R275 per primary learner, group of 10",
+      "price_basis": "Per primary learner, group of 10 (R2,750 for the group). High-school learners: from R300 per learner, group of 10. Group of 20: from R250 primary / R275 secondary. Reserve entry is payable at the gate and is not included. These figures also hold for February 2027.",
+      "alternate_prices": [
+        "Secondary / high school: from R300 per learner, group of 10",
+        "Group of 20: from R250 primary / R275 secondary"
+      ],
+      "price_status": "rate_confirmed_availability_unconfirmed",
+      "price_locked": false,
+      "do_not_publish": false,
+      "indicative_note": "School activity rates confirmed. Reserve entry is extra and is not marked up. The operator does not cater. Transport is enquire-only.",
+      "best_window": "February 2027 (Term 1). Transport, meals and park conservation fees are quoted separately.",
+      "audience": "School and college groups, from a group of 10",
+      "itinerary": [
+        "A 90-minute guided boat cruise on Blyde Dam, with canyon views — a Geography outing. Arrive early; reserve entry is paid at the gate."
+      ],
+      "inclusions": [
+        "The guided school boat cruise"
+      ],
+      "exclusions": [
+        "Reserve entry at the gate",
+        "Transport and meals"
+      ],
+      "cta": "Request a quote",
+      "contacts": {
+        "email": "bookings@earthsigntravel.co.za",
+        "website": "https://earthsigntravel.co.za",
+        "tel": "079 199 4049",
+        "whatsapp": "073 740 9310",
+        "handle": "@earthsigntravels"
+      }
+    },
+    {
+      "id": "E04",
+      "slug": "school-wildlife-rehabilitation",
+      "title": "School wildlife-rehabilitation tour",
+      "category": "school-trip",
+      "destination": "Near Hoedspruit",
+      "nights": 0,
+      "duration_label": "Centre tour, from a group of 10, available from 1 February 2027",
+      "from_price_per_person": 219,
+      "from_price_display": "From R219 per learner aged 7-12, group of 10",
+      "price_basis": "Per learner aged 7-12, group of 10 (R2,188 for the group). Learners aged 13 and up: from R381 per learner, group of 10. Group of 20: from R194 (ages 7-12) or R356 (ages 13+). 2027 rates, valid 1 February 2027-31 January 2028. There is no separate school tariff; these use the published age-band rates.",
+      "alternate_prices": [
+        "Ages 13+: from R381 per learner, group of 10",
+        "Group of 20: from R194 (7-12) / R356 (13+)"
+      ],
+      "price_status": "rate_confirmed_availability_unconfirmed",
+      "price_locked": false,
+      "do_not_publish": false,
+      "indicative_note": "2027 rate confirmed. Booking is required only for groups of 15 or more. Monday-Saturday tours at 09:30 and 15:00; Sundays closed except Limpopo school holidays and long weekends (one tour at 15:00).",
+      "best_window": "Available from 1 February 2027. Transport and meals quoted separately.",
+      "audience": "School and college groups, from a group of 10",
+      "itinerary": [
+        "A guided tour at a wildlife rehabilitation centre near Hoedspruit. Suited to Life Sciences outings."
+      ],
+      "inclusions": [
+        "The centre tour at the published age-band rate"
+      ],
+      "exclusions": [
+        "Transport from Phalaborwa",
+        "Meals"
+      ],
+      "cta": "Request a quote",
+      "contacts": {
+        "email": "bookings@earthsigntravel.co.za",
+        "website": "https://earthsigntravel.co.za",
+        "tel": "079 199 4049",
+        "whatsapp": "073 740 9310",
+        "handle": "@earthsigntravels"
+      }
+    },
+    {
+      "id": "E05",
+      "slug": "school-graskop-lift-forest",
+      "title": "School Graskop Lift and Forest walk",
+      "category": "school-trip",
+      "destination": "Graskop, Mpumalanga Panorama",
+      "nights": 0,
+      "duration_label": "Lift and Forest experience, from a group of 10",
+      "from_price_per_person": 213,
+      "from_price_display": "From R213 per learner, group of 10",
+      "price_basis": "Per learner, group of 10 (R2,125 for the group), including the school Lift and Forest experience and school entrance. Group of 20: from R188 per learner. A zipline add-on can be quoted.",
+      "alternate_prices": [
+        "Group of 20: from R188 per learner",
+        "Zipline add-on (plus entrance) can be quoted from R263 per learner, group of 10"
+      ],
+      "price_status": "rate_confirmed_availability_unconfirmed",
+      "price_locked": false,
+      "do_not_publish": false,
+      "indicative_note": "School rates confirmed from 1 December 2026. Transport from Phalaborwa is enquire-only.",
+      "best_window": "February 2027 (Term 1). Transport, meals and park conservation fees are quoted separately.",
+      "audience": "School and college groups, from a group of 10",
+      "itinerary": [
+        "A Lift and Forest walk at the Graskop gorge — a Geography and ecology outing. A zipline add-on is available (minimum age 7, max weight 120 kg)."
+      ],
+      "inclusions": [
+        "School Lift and Forest experience and school entrance"
+      ],
+      "exclusions": [
+        "Transport and meals",
+        "Zipline or cliff walk unless added"
+      ],
+      "cta": "Request a quote",
+      "contacts": {
+        "email": "bookings@earthsigntravel.co.za",
+        "website": "https://earthsigntravel.co.za",
+        "tel": "079 199 4049",
+        "whatsapp": "073 740 9310",
+        "handle": "@earthsigntravels"
+      }
+    },
+    {
+      "id": "E06",
+      "slug": "school-graskop-big-swing",
+      "title": "School Big Swing at Graskop Gorge",
+      "category": "school-trip",
+      "destination": "Graskop, Mpumalanga Panorama",
+      "nights": 0,
+      "duration_label": "Big Swing (includes Lift and Forest), from a group of 10",
+      "from_price_per_person": 563,
+      "from_price_display": "From R563 per learner, group of 10",
+      "price_basis": "Per learner, group of 10 (R5,625 for the group), including school entrance and the school Big Swing (which includes the Lift and Forest experience). Group of 20: from R538 per learner. Minimum age 12, max weight 135 kg. School Big Swing capacity is 12 children per hour, so a group of 20 needs two slots.",
+      "alternate_prices": [
+        "Group of 20: from R538 per learner"
+      ],
+      "price_status": "rate_confirmed_availability_unconfirmed",
+      "price_locked": false,
+      "do_not_publish": false,
+      "indicative_note": "School rates confirmed from 1 December 2026. High school only unless the school confirms otherwise. Transport is enquire-only.",
+      "best_window": "February 2027 (Term 1). Transport, meals and park conservation fees are quoted separately.",
+      "audience": "School and college groups, from a group of 10",
+      "itinerary": [
+        "The Big Swing at the Graskop gorge, including the Lift and Forest experience. Suited to high-school groups aged 12 and up."
+      ],
+      "inclusions": [
+        "School entrance and the school Big Swing (including Lift and Forest)"
+      ],
+      "exclusions": [
+        "Transport and meals",
+        "Video add-on unless added"
+      ],
+      "cta": "Request a quote",
+      "contacts": {
+        "email": "bookings@earthsigntravel.co.za",
+        "website": "https://earthsigntravel.co.za",
+        "tel": "079 199 4049",
+        "whatsapp": "073 740 9310",
+        "handle": "@earthsigntravels"
+      }
+    },
+    {
+      "id": "E07",
+      "slug": "school-kruger-masorini",
+      "title": "School Kruger and Masorini heritage trip",
+      "category": "school-trip",
+      "destination": "Kruger National Park through Phalaborwa Gate, and the Masorini Iron Age site",
+      "nights": 0,
+      "duration_label": "Day trip, quoted to the school",
+      "from_price_per_person": null,
+      "from_price_display": "Price on request",
+      "price_basis": "No confirmed school activity selling price is on file yet, other than official park terms. We will quote transport, park fees and the heritage stop once we have the grade, group size and date.",
+      "alternate_prices": [],
+      "price_status": "on_request",
+      "price_locked": false,
+      "do_not_publish": false,
+      "indicative_note": "Do not invent a from-price. Official park fees are passed through at cost.",
+      "best_window": "February 2027 (Term 1). Transport, meals and park conservation fees are quoted separately.",
+      "audience": "School and college groups, from a group of 10",
+      "itinerary": [
+        "Enter Kruger through Phalaborwa Gate.",
+        "A visit to the Masorini Iron Age heritage site, about 12 km from the gate — a History and Social Sciences outing.",
+        "A picnic or a short game-view, shaped around the grade and the day.",
+        "Exit through Phalaborwa Gate. There is no late admission at this gate."
+      ],
+      "inclusions": [
+        "Planning and a formal quote once we have the grade, numbers and date"
+      ],
+      "exclusions": [
+        "The all-in total is quoted once park fees, transport and any guided activity are confirmed"
+      ],
+      "cta": "Request a quote",
+      "contacts": {
+        "email": "bookings@earthsigntravel.co.za",
+        "website": "https://earthsigntravel.co.za",
+        "tel": "079 199 4049",
+        "whatsapp": "073 740 9310",
+        "handle": "@earthsigntravels"
+      }
+    },
+    {
+      "id": "M01",
+      "slug": "kruger-glamping-safari",
+      "title": "Three-day Kruger glamping safari",
+      "category": "safari-stay",
+      "destination": "Kruger National Park, with transfers from OR Tambo",
+      "nights": 2,
+      "duration_label": "3 days / 2 nights, per person sharing",
+      "from_price_per_person": 11732,
+      "from_price_display": "From R11,732 per person sharing",
+      "price_basis": "Per person sharing, two people (R23,463 for two), for the 2026 Standard itinerary with return OR Tambo transfers. Calculated as the published sharing rate plus our fee, with the booking fee added once per booking. 2027 Standard and Premium Luxury itineraries are requoted.",
+      "alternate_prices": [
+        "2026 Standard, two sharing, transfers included: from R11,732 per person sharing (R23,463 for two)",
+        "2027 and Premium Luxury options, and larger groups, are quoted on the same rule once dates are known"
+      ],
+      "price_status": "unconfirmed",
+      "price_locked": false,
+      "do_not_publish": false,
+      "indicative_note": "Indicative, not a locked menu package. Supplier itineraries and rack rates were confirmed, but a travel date has not been given and peak-season rates may apply. Recalculate for the actual party and year. An older internal cash-plan figure of R11,981 per person sharing applied the booking fee per person; the catalogue uses the correct once-per-booking rule.",
+      "best_window": "Confirm the travel date. Do not assume peak-season or child rates.",
+      "audience": "Couples, friends, small groups",
+      "itinerary": [
+        "Day 1. Transfer from OR Tambo, settle into a two-night glamping stay, and dinner.",
+        "Day 2. A full-day Kruger safari, with dinner back at camp.",
+        "Day 3. A private-reserve sunset drive is typically on the packaged itinerary (timing confirmed when we book), then breakfast and the return transfer to OR Tambo."
+      ],
+      "inclusions": [
+        "Return transfers from OR Tambo",
+        "Kruger conservation fees, as packaged",
+        "Two dinners and two breakfasts",
+        "Two nights' glamping and Wi-Fi",
+        "A full-day Kruger safari and a sunset drive, as packaged"
+      ],
+      "exclusions": [
+        "Optional bush walk or extra sunrise drive, unless added",
+        "Items not listed on the chosen itinerary",
+        "The transfer element can be dropped on request and the total requoted"
+      ],
+      "cta": "Request a quote",
+      "contacts": {
+        "email": "bookings@earthsigntravel.co.za",
+        "website": "https://earthsigntravel.co.za",
+        "tel": "079 199 4049",
+        "whatsapp": "073 740 9310",
+        "handle": "@earthsigntravels"
+      }
+    }
+  ]
+}

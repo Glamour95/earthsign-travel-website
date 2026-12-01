@@ -71,6 +71,20 @@
     if (q) prefillInterest(q.getAttribute("data-quote"));
   });
 
+  /* Catalogue cards link here as index.html?package=<slug>#enquire. */
+  var packageSlug = new URLSearchParams(window.location.search).get("package");
+  if (packageSlug && document.querySelector("[data-interest]")) {
+    fetch("data/catalogue.json", { cache: "no-cache" })
+      .then(function (r) { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
+      .then(function (data) {
+        var match = (data.packages || []).find(function (p) {
+          return p.slug === packageSlug && !p.do_not_publish;
+        });
+        prefillInterest(match && match.title ? match.title : packageSlug);
+      })
+      .catch(function () { prefillInterest(packageSlug); });
+  }
+
   /* ---------- Packages ---------- */
   var grid = document.querySelector("[data-packages]");
   var filters = document.querySelector("[data-filters]");
