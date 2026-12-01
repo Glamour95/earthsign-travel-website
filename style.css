@@ -98,7 +98,7 @@ p { margin: 0 0 1em; }
 .nav a.btn { border: 0; margin-top: .6rem; color: #fff; padding: .85rem 1.4rem; }
 
 /* Seasonal banner */
-.season-bar { background: var(--ink); color: #f1e6cf; font-size: .85rem; text-align: center; padding: .55rem 1rem; }
+.season-bar { background: var(--ink); color: #f1e6cf; font-size: .85rem; line-height: 1.45; text-align: center; padding: .65rem 1rem; }
 .season-bar a { color: var(--gold-light); font-weight: 600; }
 
 /* Hero */
@@ -147,12 +147,28 @@ p { margin: 0 0 1em; }
 .pkg p { color: var(--muted); font-size: .95rem; }
 .pkg ul { margin: 0 0 1rem; padding-left: 1.1rem; font-size: .9rem; color: var(--ink-soft); }
 .pkg-price { font-family: var(--serif); font-size: 1.6rem; color: var(--ink); font-weight: 700; margin-bottom: .2rem; }
-.pkg-price small { font-family: var(--sans); font-size: .8rem; color: var(--muted); font-weight: 400; }
+.pkg-price small { display: block; margin-top: .15rem; font-family: var(--sans); font-size: .8rem; color: var(--muted); font-weight: 400; line-height: 1.4; }
 .pkg-quote { font-size: .9rem; color: var(--muted); margin-bottom: .8rem; }
-.pkg-actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: auto; }
+.pkg-note { font-size: .82rem; color: var(--muted); margin: 0 0 .8rem; }
+.pkg-actions { display: flex; flex-direction: column; align-items: stretch; gap: .5rem; margin-top: auto; }
+.pkg-actions .btn { width: 100%; text-align: center; }
 .pkg-error { color: #b3261e; font-size: .85rem; margin-top: .6rem; min-height: 1em; }
 .empty { text-align: center; padding: 2rem; color: var(--muted); border: 1px dashed var(--line); border-radius: var(--radius); }
-.secure-note { text-align: center; font-size: .85rem; color: var(--muted); margin-top: 1.4rem; }
+.secure-note { text-align: center; font-size: .85rem; color: var(--muted); margin: 1.4rem 0 0; }
+
+.pay-marks { list-style: none; display: flex; flex-wrap: wrap; gap: .45rem; padding: 0; margin: .9rem 0 0; justify-content: center; }
+.pay-badge {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 2rem; min-width: 4.6rem; padding: .35rem .7rem;
+  border: 1px solid var(--line); border-radius: 8px; background: #fff; color: var(--ink);
+  font-size: .72rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; line-height: 1;
+}
+.booking-pay { margin-top: 1.2rem; }
+.booking-pay .pay-marks { justify-content: flex-start; }
+.booking-pay .secure-note { text-align: left; margin-top: 0; }
+#enquire { border-top: 1px solid var(--line); }
+
+.reviews-cta { display: flex; justify-content: center; margin-top: .4rem; }
 
 /* Season */
 .season { display: grid; gap: 1.5rem; align-items: center; }
@@ -188,7 +204,7 @@ p { margin: 0 0 1em; }
 .form input, .form select, .form textarea { width: 100%; padding: .75rem .85rem; border: 1px solid var(--line); border-radius: 10px; font: inherit; color: var(--ink); background: #fff; }
 .form input:focus, .form select:focus, .form textarea:focus { outline: 2px solid var(--gold-light); border-color: var(--gold); }
 .form textarea { min-height: 120px; resize: vertical; }
-.form .hidden { position: absolute; left: -9999px; }
+.form .hidden, .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 .form-status { font-size: .9rem; min-height: 1.2em; }
 .form-status.ok { color: #1f7a3a; }
 .form-status.err { color: #b3261e; }
@@ -197,14 +213,29 @@ p { margin: 0 0 1em; }
 .contact-list span { display: block; font-size: .78rem; color: var(--muted); text-transform: uppercase; letter-spacing: .12em; }
 
 /* Footer */
-.site-footer { background: var(--ink); color: #bdb4a3; padding: 3rem 0 1.5rem; font-size: .92rem; }
+.site-footer { background: var(--ink); color: #bdb4a3; padding: 3rem 0 6rem; font-size: .92rem; }
 .footer-grid { display: grid; gap: 2rem; grid-template-columns: 1fr; }
 .site-footer h4 { color: #fff; font-family: var(--serif); font-size: 1.2rem; }
 .site-footer a { color: #e7dcc6; text-decoration: none; }
 .site-footer a:hover { color: var(--gold-light); }
 .site-footer ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .45rem; }
 .footer-logo { width: 80px; height: 80px; border-radius: 50%; margin-bottom: 1rem; }
-.footer-bottom { border-top: 1px solid #2c2a26; margin-top: 2rem; padding-top: 1.2rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .6rem; font-size: .82rem; }
+.newsletter { border-top: 1px solid #2c2a26; margin-top: 2rem; padding-top: 1.4rem; max-width: 34rem; }
+.newsletter h4 { margin-bottom: .35rem; }
+.newsletter p { margin: 0 0 .8rem; color: #bdb4a3; }
+.newsletter-fields { display: grid; gap: .5rem; }
+.newsletter-fields label { font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; font-weight: 600; color: #e7dcc6; }
+.newsletter-fields input {
+  width: 100%; padding: .75rem .85rem; border-radius: 10px;
+  border: 1px solid #3a3326; background: #1b1915; color: #fff; font: inherit;
+}
+.newsletter-fields input:focus { outline: 2px solid var(--gold-light); border-color: var(--gold); }
+.newsletter-fields button { width: 100%; }
+.newsletter-fields .form-status { min-height: 1.2em; }
+.newsletter-thanks { color: var(--gold-light); margin: 0; }
+.site-footer ul.pay-marks { display: flex; flex-wrap: wrap; gap: .45rem; margin: 1rem 0 0; justify-content: flex-start; }
+.site-footer .pay-badge { background: transparent; border-color: #3a3326; color: #e7dcc6; }
+.footer-bottom { border-top: 1px solid #2c2a26; margin-top: 1.4rem; padding-top: 1.2rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .6rem; font-size: .82rem; }
 
 /* WhatsApp float */
 .wa-float { position: fixed; right: 1rem; bottom: 1rem; z-index: 60; width: 56px; height: 56px; border-radius: 50%; background: #25d366; display: grid; place-items: center; box-shadow: 0 8px 20px rgba(0,0,0,.25); }
@@ -227,6 +258,9 @@ p { margin: 0 0 1em; }
   .form-row { grid-template-columns: 1fr 1fr; }
   .filters { grid-template-columns: repeat(3, 1fr) auto; align-items: end; }
   .footer-grid { grid-template-columns: 1.4fr 1fr 1fr; }
+  .newsletter-fields { grid-template-columns: 1fr auto; align-items: end; }
+  .newsletter-fields label, .newsletter-fields .form-status { grid-column: 1 / -1; }
+  .newsletter-fields button { width: auto; }
 }
 
 /* Desktop */
