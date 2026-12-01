@@ -401,6 +401,81 @@ test("checkout return URLs use the live domain for test and live keys", async ()
   }
 });
 
+test("from-price checkout charges the total, and the deposit is half of that total", async () => {
+  const cases = [
+    { id: "festive-adventure-day", perPerson: 95000 },
+    { id: "festive-canyon-boat-cruise", perPerson: 63100 },
+    { id: "festive-conservation-centre-day", perPerson: 48800 },
+  ];
+  for (const item of cases) {
+    for (const travellers of [1, 4]) {
+      const total = item.perPerson * travellers;
+      const deposit = checkoutFn.halfRoundedToCents(total);
+      assert.equal(checkoutFn.findPrice(item.id, "full", travellers).amount, total);
+      assert.equal(checkoutFn.findPrice(item.id, "deposit", travellers).amount, deposit);
+      assert.equal(checkoutFn.findPrice(item.id, "full", String(travellers)).amount, total);
+    }
+  }
+  assert.equal(checkoutFn.findPrice("festive-adventure-day", "deposit", 1).amount, 47500);
+  assert.equal(checkoutFn.findPrice("festive-adventure-day", "full", 4).amount, 380000);
+  assert.equal(checkoutFn.findPrice("festive-adventure-day", "deposit", 4).amount, 190000);
+  assert.equal(checkoutFn.findPrice("festive-canyon-boat-cruise", "full", 4).amount, 252400);
+  assert.equal(checkoutFn.findPrice("festive-canyon-boat-cruise", "deposit", 4).amount, 126200);
+  assert.equal(checkoutFn.findPrice("festive-conservation-centre-day", "full", 1).amount, 48800);
+  assert.equal(checkoutFn.findPrice("festive-conservation-centre-day", "deposit", 4).amount, 97600);
+
+  assert.equal(checkoutFn.halfRoundedToCents(401), 201);
+  const odd = catalogue.packages.find((item) => item.id === "festive-adventure-day");
+  const previousFull = odd.pricing.full;
+  odd.pricing.full = 401;
+  try {
+    assert.equal(checkoutFn.findPrice("festive-adventure-day", "deposit", 1).amount, 201);
+    assert.equal(checkoutFn.findPrice("festive-adventure-day", "full", 1).amount, 401);
+  } finally {
+    odd.pricing.full = previousFull;
+  }
+
+  for (const bad of [undefined, "", 0, 61, 1.5, -1, true]) {
+    assert.equal(typeof checkoutFn.findPrice("festive-adventure-day", "full", bad).error, "string");
+  }
+
+  const previousKey = process.env.YOCO_SECRET_KEY;
+  const originalFetch = global.fetch;
+  const sent = [];
+  global.fetch = async (_url, options) => {
+    sent.push(JSON.parse(options.body));
+    return {
+      ok: true,
+      status: 200,
+      json: async () => ({ id: "ch_group", redirectUrl: "https://c.yoco.com/checkout/ch_group" }),
+    };
+  };
+  try {
+    process.env.YOCO_SECRET_KEY = "sk_test_example";
+    const res = await checkoutFn.handler({
+      httpMethod: "POST",
+      headers: { host: "earthsigntravel.co.za" },
+      body: JSON.stringify({
+        packageId: "festive-adventure-day",
+        paymentType: "deposit",
+        travellers: 4,
+        amount: 1,
+      }),
+    });
+    assert.equal(res.statusCode, 200);
+    assert.equal(sent[0].amount, 190000);
+    assert.equal(sent[0].metadata.travellers, "4");
+    assert.equal(sent[0].metadata.totalCents, "380000");
+    assert.equal(sent[0].metadata.paymentType, "deposit");
+    const logs = JSON.stringify(sent[0]);
+    assert.equal(logs.includes("sk_test_example"), false);
+  } finally {
+    global.fetch = originalFetch;
+    if (previousKey === undefined) delete process.env.YOCO_SECRET_KEY;
+    else process.env.YOCO_SECRET_KEY = previousKey;
+  }
+});
+
 test("redact removes secret fields at any depth", () => {
   assert.deepEqual(register.redact({ id: "sub_1", secret: "whsec_x", nested: { webhookSecret: "no" } }), {
     id: "sub_1",

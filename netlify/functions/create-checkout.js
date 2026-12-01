@@ -13,6 +13,8 @@ const catalogue = require("../../data/packages.json");
 const YOCO_CHECKOUT_URL = "https://payments.yoco.com/api/checkouts";
 const PUBLIC_SITE = "https://earthsigntravel.co.za";
 const PAYMENT_TYPES = ["deposit", "full"];
+const MIN_TRAVELLERS = 1;
+const MAX_TRAVELLERS = 60;
 
 function json(statusCode, body) {
   return {
@@ -30,10 +32,43 @@ function siteUrl(event) {
   return PUBLIC_SITE;
 }
 
-function findPrice(packageId, paymentType) {
+function parseTravellers(value) {
+  if (value === null || value === undefined || value === "" || typeof value === "boolean") {
+    return { error: "Enter the number of travellers (1 to 60)." };
+  }
+  const travellers = typeof value === "number" ? value : Number(String(value).trim());
+  if (!Number.isInteger(travellers) || travellers < MIN_TRAVELLERS || travellers > MAX_TRAVELLERS) {
+    return { error: "Enter the number of travellers (1 to 60)." };
+  }
+  return { travellers };
+}
+
+// Half of an integer cent total, rounded to the nearest cent (half rounds up).
+function halfRoundedToCents(totalCents) {
+  return Math.round(totalCents / 2);
+}
+
+function findPrice(packageId, paymentType, travellersInput) {
   const pkg = (catalogue.packages || []).find((p) => p.id === packageId && p.active !== false);
   if (!pkg) return { error: "Unknown package." };
   if (!pkg.pricing) return { error: "This trip is quote-only. Please request a quote." };
+
+  // A from-price is per person. The charged amount is that rate times the
+  // number of travellers. Any amount in the request is ignored.
+  if (pkg.pricing.from) {
+    const perPerson = pkg.pricing.full;
+    if (!Number.isInteger(perPerson) || perPerson < 1) {
+      return { error: "No per-person price is set for this package." };
+    }
+    const parsed = parseTravellers(travellersInput);
+    if (parsed.error) return parsed;
+    const total = perPerson * parsed.travellers;
+    if (!Number.isSafeInteger(total)) return { error: "That group is too large to price online." };
+    const amount = paymentType === "deposit" ? halfRoundedToCents(total) : total;
+    if (amount < 200) return { error: "Yoco does not accept payments below R2." };
+    return { pkg, amount, travellers: parsed.travellers, total, perPerson };
+  }
+
   const amount = pkg.pricing[paymentType];
   if (!Number.isInteger(amount)) return { error: `No ${paymentType} price is set for this package.` };
   if (amount < 200) return { error: "Yoco does not accept payments below R2." };
@@ -61,7 +96,8 @@ exports.handler = async (event) => {
   const paymentType = String(input.paymentType || "");
   if (!PAYMENT_TYPES.includes(paymentType)) return json(400, { error: "Choose deposit or full payment." });
 
-  const found = findPrice(packageId, paymentType);
+  // travellers is a count, not a price. input.amount is never read.
+  const found = findPrice(packageId, paymentType, input.travellers);
   if (found.error) return json(400, { error: found.error });
   const { pkg, amount } = found;
 
@@ -83,6 +119,9 @@ exports.handler = async (event) => {
       paymentType,
       priceBasis: (pkg.pricing && pkg.pricing.basis) || "",
       source: "earthsigntravel.co.za",
+      ...(found.travellers
+        ? { travellers: String(found.travellers), totalCents: String(found.total) }
+        : {}),
     },
   };
 
@@ -101,7 +140,14 @@ exports.handler = async (event) => {
       console.error("Yoco checkout failed", res.status, data && (data.errorCode || data.message || data.description));
       return json(502, { error: "We couldn't start the payment. Please try again or WhatsApp us." });
     }
-    console.log("Yoco checkout created", { checkoutId: data.id, packageId: pkg.id, paymentType, amount, mode: data.processingMode });
+    console.log("Yoco checkout created", {
+      checkoutId: data.id,
+      packageId: pkg.id,
+      paymentType,
+      amount,
+      travellers: found.travellers,
+      mode: data.processingMode,
+    });
     return json(200, { redirectUrl: data.redirectUrl, checkoutId: data.id });
   } catch (err) {
     console.error("Yoco request error", err && err.message);
@@ -111,5 +157,7 @@ exports.handler = async (event) => {
 
 // Exported for tests and scripts.
 exports.findPrice = findPrice;
+exports.halfRoundedToCents = halfRoundedToCents;
+exports.MAX_TRAVELLERS = MAX_TRAVELLERS;
 exports.siteUrl = siteUrl;
 exports.PUBLIC_SITE = PUBLIC_SITE;

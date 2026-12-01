@@ -1,5 +1,5 @@
 {
-  "_readme": "Single source of truth for packages. The website cards AND the Yoco checkout function read this file. Prices are in CENTS (R1 = 100). Set pricing to null for quote-only trips. See README.md > Adding packages. The only approved public prices are the festive staff-outing from prices already published on social/festive/30nov-status-2-staff-outings-1080x1920.png and the matching outings carousel: Adventure day R950, Canyon boat cruise R631, Conservation centre day R488, each per person for a group of 10. Do not add any other amount. Deposit is half of that from price, per person, because that same graphic says a 50% deposit secures the date. Pay now charges the from price for one person, not a group total.",
+  "_readme": "Single source of truth for packages. The website cards AND the Yoco checkout function read this file. Prices are in CENTS (R1 = 100). Set pricing to null for quote-only trips. See README.md > Adding packages. The only approved public from prices are the festive staff outings: Adventure day R950, Canyon boat cruise R631, Conservation centre day R488, each per person. For those packages pricing.full is the per-person from price. The checkout multiplies it by the number of travellers (1 to 60). Pay now charges that total. Pay deposit charges half of that total, rounded to the nearest cent. Do not store a separate deposit amount for these packages.",
   "currency": "ZAR",
   "regions": {
     "kruger-mpumalanga": "Kruger & Mpumalanga",
@@ -55,8 +55,7 @@
       "pricing": {
         "basis": "per person, group of 10",
         "from": true,
-        "full": 95000,
-        "deposit": 47500
+        "full": 95000
       }
     },
     {
@@ -78,7 +77,6 @@
         "basis": "per person, group of 10",
         "from": true,
         "full": 63100,
-        "deposit": 31550,
         "note": "Park entry is extra."
       }
     },
@@ -99,8 +97,7 @@
       "pricing": {
         "basis": "per person, group of 10",
         "from": true,
-        "full": 48800,
-        "deposit": 24400
+        "full": 48800
       }
     },
     {

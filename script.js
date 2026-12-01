@@ -114,16 +114,23 @@
     var includes = (p.includes || []).map(function (i) { return "<li>" + esc(i) + "</li>"; }).join("");
     var price, actions;
     var wa = '<a class="btn btn--outline btn--sm" href="' + esc(waBookHref(p.name)) + '" target="_blank" rel="noopener">Book on WhatsApp</a>';
-    if (priced) {
+    if (priced && pricing.from && Number.isInteger(full)) {
+      price = '<div class="pkg-price">From ' + rand(full) +
+        ' <small>' + esc(pricing.basis || "per person") + "</small></div>" +
+        '<p class="pkg-note">The total is this from price times the number of travellers. Pay now charges that total. Pay deposit charges half of the total.</p>' +
+        (pricing.note ? '<p class="pkg-note">' + esc(pricing.note) + "</p>" : "") +
+        '<label class="pkg-travellers">Number of travellers' +
+        '<input type="number" name="travellers" min="1" max="60" step="1" required inputmode="numeric" data-travellers data-per-person="' + full + '" aria-required="true">' +
+        "</label>" +
+        '<p class="pkg-totals" data-totals aria-live="polite">Enter the number of travellers (1 to 60) to see the total and the deposit.</p>';
+      actions = wa +
+        '<button class="btn btn--outline btn--sm" type="button" data-pay="deposit" data-id="' + esc(p.id) + '" aria-label="Pay deposit for ' + esc(p.name) + '">Pay deposit</button>' +
+        '<button class="btn btn--gold btn--sm" type="button" data-pay="full" data-id="' + esc(p.id) + '" aria-label="Pay now for ' + esc(p.name) + '">Pay now</button>';
+    } else if (priced) {
       var show = Number.isInteger(full) ? full : dep;
-      var fromWord = pricing.from ? "From " : "";
-      price = '<div class="pkg-price">' + fromWord + rand(show) +
-        ' <small>' + esc(pricing.basis || "") + "</small></div>";
-      if (pricing.from) {
-        price += '<p class="pkg-note">Pay now charges this from price for one person. Pay deposit charges half of it.</p>';
-      } else if (Number.isInteger(dep) && Number.isInteger(full)) {
-        price += '<div class="pkg-quote">Deposit ' + rand(dep) + "</div>";
-      }
+      price = '<div class="pkg-price">' + rand(show) +
+        ' <small>' + esc(pricing.basis || "") + "</small></div>" +
+        (Number.isInteger(dep) && Number.isInteger(full) ? '<div class="pkg-quote">Deposit ' + rand(dep) + "</div>" : "");
       if (pricing.note) price += '<p class="pkg-note">' + esc(pricing.note) + "</p>";
       actions = wa +
         (Number.isInteger(dep) ? '<button class="btn btn--outline btn--sm" type="button" data-pay="deposit" data-id="' + esc(p.id) + '" aria-label="Pay deposit for ' + esc(p.name) + '">Pay deposit</button>' : "") +
@@ -194,11 +201,51 @@
       filters.addEventListener("submit", function (e) { e.preventDefault(); });
     }
 
+    function bookingFigures(perPersonCents, travellers) {
+      var total = perPersonCents * travellers;
+      return { total: total, deposit: Math.round(total / 2) };
+    }
+
+    function showBookingTotals(cardEl) {
+      var input = cardEl.querySelector("[data-travellers]");
+      var out = cardEl.querySelector("[data-totals]");
+      if (!input || !out) return;
+      var perPerson = Number(input.getAttribute("data-per-person"));
+      var raw = String(input.value).trim();
+      var travellers = Number(raw);
+      if (!raw || !Number.isInteger(travellers) || travellers < 1 || travellers > 60) {
+        out.textContent = "Enter the number of travellers (1 to 60) to see the total and the deposit.";
+        return;
+      }
+      var figures = bookingFigures(perPerson, travellers);
+      var people = travellers === 1 ? "traveller" : "travellers";
+      out.textContent = "Total " + rand(figures.total) + " for " + travellers + " " + people + ". Deposit " + rand(figures.deposit) + ", half the total.";
+    }
+
+    grid.addEventListener("input", function (e) {
+      var input = e.target.closest("[data-travellers]");
+      if (!input) return;
+      showBookingTotals(input.closest(".pkg"));
+    });
+
     grid.addEventListener("click", function (e) {
       var btn = e.target.closest("[data-pay]");
       if (!btn) return;
-      var errEl = btn.closest(".pkg").querySelector(".pkg-error");
+      var cardEl = btn.closest(".pkg");
+      var errEl = cardEl.querySelector(".pkg-error");
       errEl.textContent = "";
+      var travellersInput = cardEl.querySelector("[data-travellers]");
+      var payload = { packageId: btn.getAttribute("data-id"), paymentType: btn.getAttribute("data-pay") };
+      if (travellersInput) {
+        var raw = String(travellersInput.value).trim();
+        var travellers = Number(raw);
+        if (!raw || !Number.isInteger(travellers) || travellers < 1 || travellers > 60) {
+          errEl.textContent = "Enter the number of travellers (1 to 60).";
+          travellersInput.focus();
+          return;
+        }
+        payload.travellers = travellers;
+      }
       var buttons = btn.parentNode.querySelectorAll("button");
       buttons.forEach(function (b) { b.disabled = true; });
       var label = btn.textContent;
@@ -206,8 +253,8 @@
       fetch(CHECKOUT_ENDPOINT, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        // Only the package id and payment type are sent. The server decides the price.
-        body: JSON.stringify({ packageId: btn.getAttribute("data-id"), paymentType: btn.getAttribute("data-pay") })
+        // Package id, payment type, and traveller count only. The server sets the amount.
+        body: JSON.stringify(payload)
       })
         .then(function (r) {
           return r.json().catch(function () { return {}; }).then(function (d) { return { ok: r.ok, d: d }; });
