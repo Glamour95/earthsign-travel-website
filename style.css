@@ -150,6 +150,10 @@ p { margin: 0 0 1em; }
 .pkg-price small { display: block; margin-top: .15rem; font-family: var(--sans); font-size: .8rem; color: var(--muted); font-weight: 400; line-height: 1.4; }
 .pkg-quote { font-size: .9rem; color: var(--muted); margin-bottom: .8rem; }
 .pkg-note { font-size: .82rem; color: var(--muted); margin: 0 0 .8rem; }
+.pkg-travellers { display: grid; gap: .35rem; margin: 0 0 .55rem; font-size: .85rem; font-weight: 600; color: var(--ink); }
+.pkg-travellers input { width: 100%; padding: .7rem .8rem; border: 1px solid var(--line); border-radius: 10px; font: inherit; font-weight: 500; color: var(--ink); background: #fff; }
+.pkg-travellers input:focus { outline: 2px solid var(--gold-light); border-color: var(--gold); }
+.pkg-totals { font-size: .95rem; font-weight: 600; color: var(--ink); margin: 0 0 .85rem; }
 .pkg-actions { display: flex; flex-direction: column; align-items: stretch; gap: .5rem; margin-top: auto; }
 .pkg-actions .btn { width: 100%; text-align: center; }
 
