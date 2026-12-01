@@ -152,6 +152,32 @@ p { margin: 0 0 1em; }
 .pkg-note { font-size: .82rem; color: var(--muted); margin: 0 0 .8rem; }
 .pkg-actions { display: flex; flex-direction: column; align-items: stretch; gap: .5rem; margin-top: auto; }
 .pkg-actions .btn { width: 100%; text-align: center; }
+
+/* Package catalogue (/packages/) */
+.catalogue-hero { min-height: 62vh; }
+.catalogue-intro { max-width: 760px; margin: 0 auto 1.5rem; text-align: center; }
+.catalogue-intro p { color: var(--muted); }
+.catalogue-contacts { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem 1.2rem; margin: 0; padding: 0; list-style: none; }
+.catalogue-contacts a { color: var(--ink); font-weight: 600; text-decoration: none; }
+.catalogue-contacts a:hover { color: var(--gold); }
+.catalogue-jump { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; margin: 1.6rem 0 0; }
+.catalogue-jump a { text-decoration: none; background: var(--gold-soft); color: #7a5a22; border-radius: 999px; padding: .45rem .9rem; font-size: .85rem; font-weight: 600; }
+.catalogue-jump a:hover { background: var(--gold); color: #fff; }
+.catalogue-group { scroll-margin-top: 84px; }
+.catalogue-group + .catalogue-group { margin-top: 3.5rem; }
+.pkg-dest { margin: 0 0 .25rem; color: var(--gold); font-weight: 600; font-size: .92rem; }
+.pkg-duration { margin: 0 0 .85rem; }
+.pkg-alts { margin: .35rem 0 .8rem; }
+.pkg-details { margin: 0 0 1rem; border-top: 1px solid var(--line); padding-top: .75rem; }
+.pkg-details summary { cursor: pointer; font-weight: 600; color: var(--ink); }
+.pkg-details summary:hover { color: var(--gold); }
+.pkg-details summary:focus-visible { outline: 3px solid var(--gold-light); outline-offset: 2px; }
+.pkg-itinerary { margin-top: .8rem; }
+.pkg-itinerary p, .pkg-excluded p { margin: 0 0 .55rem; font-size: .9rem; }
+.pkg-excluded { margin-top: .4rem; }
+.catalogue-contact { display: grid; gap: 1.25rem; align-items: center; }
+.section--dark .catalogue-contact .contact-list span { color: #cfc6b5; }
+.section--dark .catalogue-contact .contact-list a { color: var(--gold-light); }
 .pkg-error { color: #b3261e; font-size: .85rem; margin-top: .6rem; min-height: 1em; }
 .empty { text-align: center; padding: 2rem; color: var(--muted); border: 1px dashed var(--line); border-radius: var(--radius); }
 .secure-note { text-align: center; font-size: .85rem; color: var(--muted); margin: 1.4rem 0 0; }
@@ -276,5 +302,9 @@ p { margin: 0 0 1em; }
   .season { grid-template-columns: 1fr 1fr; }
   .corp { grid-template-columns: 1.1fr .9fr; }
   .enquire { grid-template-columns: .8fr 1.2fr; }
+  .catalogue-contact { grid-template-columns: 1.1fr .9fr; }
   .footer-grid { grid-template-columns: 1.6fr 1fr 1fr 1fr; }
+  .site-header .container { height: auto; min-height: 68px; }
+  .nav { flex-wrap: wrap; justify-content: flex-end; row-gap: .4rem; column-gap: 1.05rem; max-width: 760px; }
+  .nav a { white-space: nowrap; }
 }
