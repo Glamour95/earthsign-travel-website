@@ -68,3 +68,13 @@ These were already in `images/` and are reused on the service cards. This reposi
 | `zanzibar-dhow.webp` | Island & international escapes |
 | `romantic-pool.webp` | Romantic escapes |
 | `safari.jpg` | Incentive & safari trips |
+
+## Added for /festive-kruger-days/ (17 December 2026)
+
+Photos are in `festive-kruger-days/images/`. Credits follow the Wikimedia Commons licences already used for the WhatsApp catalogue.
+
+- `half-day-kruger-safari.jpg`: Pierre André Leclercq, CC BY-SA 4.0, via Wikimedia Commons
+- `private-full-day-kruger-safari.jpg`: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons
+- `elephant-wildlife-blyde-boat.jpg`: lumoplank, CC0, via Wikimedia Commons
+- `or-tambo-private-transfer.jpg`: Nick-D, CC BY-SA 4.0, via Wikimedia Commons
+- `or-tambo-panorama-transfer.jpg`: South African Tourism from South Africa, CC BY 2.0, via Wikimedia Commons
